@@ -49,7 +49,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
       tag: 'HOW OUR PROCESS WORKS',
       titlePart1: 'BUILT FOR ATTIC ',
       titleSpan: 'INSULATION CONTRACTORS.',
-      subtitle: 'Designed for attic insulation contractors and business owners. We run the ads, qualify homeowners and book estimate appointments on your calendar, and you pay per appointment that shows.',
+      subtitle: 'Designed for attic insulation contractors and business owners. We run the ads and book estimate appointments on your calendar, and you pay per appointment that shows.',
       ctaButton: 'See If Your City Is Available',
       cards: [
         {
@@ -66,8 +66,8 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           name: 'Homeowner Screening',
           company: 'Property & Scope Checks',
           niche: 'Step 02 · Qualification',
-          quote: 'We qualify homeowners on location, property ownership, and attic project scope before scheduling any visit.',
-          result: 'No shared contact lists sold',
+          quote: 'We confirm location, property ownership, and attic project scope before scheduling any visit.',
+          result: 'Exclusive booked estimate appointments',
           stats: { shownEstimates: 2, closedJobs: 1, ticketValue: 'Qualified' }
         },
         {
@@ -76,7 +76,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           company: 'Clear Expectations',
           niche: 'Step 03 · Preparation',
           quote: 'On our price-educated option, we speak with homeowners beforehand so they understand your pricing before you arrive.',
-          result: 'Reminders sent prior to appointment',
+          result: 'Clear pricing before the appointment',
           stats: { shownEstimates: 3, closedJobs: 1, ticketValue: 'Prepared' }
         },
         {
@@ -132,11 +132,11 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
         },
         {
           image: 'https://res.cloudinary.com/diwxs2xe8/image/upload/v1792854944/Image_24_ppwwz3.jpg',
-          name: 'Kvalificering av Husägare',
+          name: 'Förberedelse av Offertbesök',
           company: 'Kontroll av Omfattning',
           niche: 'Steg 02 · Urval',
           quote: 'Vi kontrollerar ägandeskap, plats och projektomfattning innan ett offertbesök bokas in.',
-          result: 'Inga delade kontaktlistor',
+          result: 'Exklusiva bokade offertmöten',
           stats: { shownEstimates: 2, closedJobs: 1, ticketValue: 'Granskad' }
         },
         {
@@ -145,7 +145,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           company: 'Tydliga Förväntningar',
           niche: 'Steg 03 · Förberedelse',
           quote: 'Med vårt prisinformerade alternativ pratar vi med husägaren i förväg så att prisnivån är tydlig före besöket.',
-          result: 'Påminnelser skickas före mötet',
+          result: 'Tydlig prisbild före mötet',
           stats: { shownEstimates: 3, closedJobs: 1, ticketValue: 'Förberedd' }
         },
         {
@@ -187,7 +187,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
       tag: 'CÓMO FUNCIONA EL PROCESO',
       titlePart1: 'PARA CONTRATISTAS DE ',
       titleSpan: 'AISLAMIENTO DE ÁTICOS.',
-      subtitle: 'Servicio de concertación de citas B2B para contratistas y propietarios de empresas de aislamiento de áticos. Gestionamos los anuncios, calificamos propietarios y pagas por cita realizada.',
+      subtitle: 'Servicio de concertación de citas B2B para contratistas y propietarios de empresas de aislamiento de áticos. Gestionamos los anuncios y agendamos citas de presupuesto en tu calendario, y pagas por cita realizada.',
       ctaButton: 'Comprobar disponibilidad de tu ciudad',
       cards: [
         {
@@ -205,7 +205,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           company: 'Revisión de Alcance',
           niche: 'Paso 02 · Filtro',
           quote: 'Verificamos ubicación, titularidad de la vivienda y alcance del trabajo antes de agendar cualquier visita.',
-          result: 'No vendemos listas compartidas',
+          result: 'Citas exclusivas de presupuesto',
           stats: { shownEstimates: 2, closedJobs: 1, ticketValue: 'Filtrado' }
         },
         {
@@ -214,7 +214,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           company: 'Expectativas Claras',
           niche: 'Paso 03 · Preparación',
           quote: 'En la opción con precio informado, hablamos primero con el propietario para que conozca tus tarifas antes de la visita.',
-          result: 'Recordatorios antes de la cita',
+          result: 'Precios claros antes de la cita',
           stats: { shownEstimates: 3, closedJobs: 1, ticketValue: 'Informado' }
         },
         {
@@ -256,7 +256,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
       tag: 'SO FUNKTIONIERT UNSER PROZESS',
       titlePart1: 'FÜR DACHBODENDÄMMUNGS-',
       titleSpan: 'FACHBETRIEBE.',
-      subtitle: 'B2B-Terminvereinbarung für Fachbetriebe und Inhaber im Bereich Dachbodendämmung. Wir schalten Anzeigen, qualifizieren Eigentümer und Sie zahlen pro wahrgenommenem Kostenvoranschlagstermin.',
+      subtitle: 'B2B-Terminvereinbarung für Fachbetriebe und Inhaber im Bereich Dachbodendämmung. Wir schalten Anzeigen, buchen Kostenvoranschlagstermine in Ihren Kalender und Sie zahlen pro wahrgenommenem Termin.',
       ctaButton: 'Prüfen Sie, ob Ihre Stadt verfügbar ist',
       cards: [
         {
@@ -274,7 +274,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           company: 'Umfang & Standort',
           niche: 'Schritt 02 · Prüfung',
           quote: 'Wir prüfen Standort, Immobilieneigentum und Projektumfang, bevor ein Kostenvoranschlagstermin gebucht wird.',
-          result: 'Keine geteilten Kontaktlisten',
+          result: 'Exklusive Kostenvoranschlagstermine',
           stats: { shownEstimates: 2, closedJobs: 1, ticketValue: 'Geprüft' }
         },
         {
@@ -283,7 +283,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
           company: 'Klare Erwartungen',
           niche: 'Schritt 03 · Vorbereitung',
           quote: 'Bei der preisaufgeklärten Option sprechen wir vorab mit dem Eigentümer, damit der Preisrahmen vor Ihrem Besuch bekannt ist.',
-          result: 'Erinnerungen vor dem Termin',
+          result: 'Klare Preisinfo vor dem Termin',
           stats: { shownEstimates: 3, closedJobs: 1, ticketValue: 'Aufgeklärt' }
         },
         {
@@ -316,7 +316,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({ onOpenQuiz }) => {
         {
           image: 'https://res.cloudinary.com/diwxs2xe8/image/upload/v1792854844/Image_23_rba7bx.jpg',
           tag: 'Beispiel #3',
-          caption: 'Terminerinnerung vorab',
+          caption: 'Terminbestätigung vorab',
           location: 'Nachfassung'
         }
       ]

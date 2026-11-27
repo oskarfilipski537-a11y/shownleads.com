@@ -71,7 +71,7 @@ export const OurServicesPage: React.FC<OurServicesPageProps> = ({
       icon: Share2,
       features: [
         "Consistent posting schedule highlighting completed jobs and client reviews",
-        "Direct message triage with inbound lead handoff to setters",
+        "Direct message triage with inbound appointment handoff to setters",
         "Highlight cover design, profile bio optimization, and link tree funnel routing",
         "Review syndication turning positive homeowner feedback into public social proof"
       ],
@@ -109,7 +109,7 @@ export const OurServicesPage: React.FC<OurServicesPageProps> = ({
     },
     {
       id: "linkedin-all-bound",
-      title: "LinkedIn All-Bound (B2B Lead Engine)",
+      title: "LinkedIn All-Bound (B2B Appointment Setting)",
       category: "b2b",
       tag: "B2B & Partnerships",
       summary: "Account-based executive outreach for commercial contractors, IT sourcing firms, recruitment agencies, and real estate developers.",
@@ -127,15 +127,15 @@ export const OurServicesPage: React.FC<OurServicesPageProps> = ({
       title: "Dedicated Cold & Nurture Email Infrastructure",
       category: "b2b",
       tag: "Deliverability Engine",
-      summary: "Industrial-grade email infrastructure with dedicated sending domains, warm-up automation, and 60-day multi-channel lead nurture sequences.",
+      summary: "Industrial-grade email infrastructure with dedicated sending domains, warm-up automation, and 60-day multi-channel follow-up sequences.",
       icon: Mail,
       features: [
         "Secondary sending domains with SPF, DKIM, DMARC, and MX records configured",
         "Automated mailbox warming to maintain 98%+ primary inbox deliverability",
         "60-day automated homeowner educational follow-up sequences",
-        "Unresponsive lead reactivation campaigns turning dead lists into cash"
+        "Follow-up campaigns converting delayed inquiries into booked estimate appointments"
       ],
-      impact: "Reclaims 15% to 20% of past unconverted leads into scheduled appointments."
+      impact: "Converts 15% to 20% of delayed inquiries into scheduled appointments."
     }
   ];
 
@@ -301,7 +301,7 @@ export const OurServicesPage: React.FC<OurServicesPageProps> = ({
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/[0.06] border border-white/10 text-white font-sans font-medium text-xs sm:text-sm uppercase tracking-[0.08em] hover:bg-white/[0.12] transition-all cursor-pointer backdrop-blur-md"
                 >
                   <PhoneCall className="w-4 h-4 text-blue-400" />
-                  <span>Talk to a Lead Specialist</span>
+                  <span>Talk to an Appointment Specialist</span>
                 </button>
               )}
             </div>

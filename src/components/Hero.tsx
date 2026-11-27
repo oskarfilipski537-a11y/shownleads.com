@@ -64,7 +64,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
             variants={itemVariants}
             className="font-sans text-base sm:text-lg lg:text-[1.15rem] text-[#fffdf9]/85 font-normal max-w-3xl leading-[1.68] mb-10"
           >
-            Built for attic insulation contractors and business owners. We run the ads, qualify homeowners and book estimate appointments on your calendar, and you pay per appointment that shows.
+            Built for attic insulation contractors and business owners. We run the ads and book estimate appointments on your calendar, and you pay per appointment that shows.
           </motion.h2>
 
           {/* Dual Action Buttons */}

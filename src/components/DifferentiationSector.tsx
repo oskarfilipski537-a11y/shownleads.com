@@ -32,7 +32,7 @@ export const DifferentiationSector: React.FC<DifferentiationSectorProps> = ({ on
             <span className="font-serif italic font-normal text-blue-400 tracking-normal normal-case">
               ShownLeads
             </span>{' '}
-            Over Traditional Lead Lists
+            for Booked Estimate Appointments
           </h2>
 
           <p className="font-sans text-[15px] sm:text-[17px] text-[#fffdf9]/85 font-normal max-w-2xl mx-auto leading-relaxed mt-5">

@@ -52,8 +52,8 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
     {
       step: "04",
       time: "Day -1 & Day 0",
-      title: "Two-Way SMS Nurture & Show Confirmation",
-      desc: "Automated two-way conversational reminders are dispatched 24 hours and 2 hours prior to ensure 90%+ show attendance.",
+      title: "Phone & Calendar Show Confirmation",
+      desc: "Phone confirmations and calendar updates are completed 24 hours and 2 hours prior to ensure 90%+ show attendance.",
       icon: MessageSquare
     }
   ];
@@ -121,7 +121,7 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-white/[0.06] border border-white/10 text-white font-sans font-medium text-xs sm:text-sm uppercase tracking-[0.08em] hover:bg-white/[0.12] transition-all cursor-pointer backdrop-blur-md"
               >
                 <PhoneCall className="w-4 h-4 text-blue-400" />
-                <span>Talk to a Lead Specialist</span>
+                <span>Talk to an Appointment Specialist</span>
               </button>
             )}
           </div>
@@ -244,7 +244,7 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
           <div className="text-center max-w-2xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-[11px] uppercase tracking-[0.12em] text-blue-400 font-mono mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Speed-To-Lead Infrastructure</span>
+              <span>180-Second Response Infrastructure</span>
             </div>
             <h2 className="font-heading uppercase text-2xl sm:text-4xl text-[#fffdf9] font-normal mb-3">
               How We Maintain A 91.8% Show Rate
@@ -317,7 +317,7 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/[0.06] border border-white/10 text-white font-sans font-medium text-xs sm:text-sm uppercase tracking-[0.08em] hover:bg-white/[0.12] transition-all cursor-pointer backdrop-blur-md"
                 >
                   <PhoneCall className="w-4 h-4 text-blue-400" />
-                  <span>Talk to a Lead Specialist</span>
+                  <span>Talk to an Appointment Specialist</span>
                 </button>
               )}
             </div>

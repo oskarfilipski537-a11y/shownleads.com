@@ -65,10 +65,10 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
       role: "Head of Setter Telephony & Operations",
       location: "Dallas, TX",
       avatarInitials: "MV",
-      credential: "180s Speed-to-Lead Operations Lead",
-      bio: "Leads our dedicated US and UK setter floors. Enforces the strict 180-second speed-to-lead protocol, double-decision-maker intake confirmations, and automated two-way SMS reminder workflows that sustain our 94.6% verified show rate.",
+      credential: "180s Setter Response Operations Lead",
+      bio: "Leads our dedicated US and UK setter floors. Enforces the strict 180-second response protocol, double-decision-maker intake confirmations, and phone confirmation workflows that sustain our 94.6% verified show rate.",
       focus: "Telephony Speed, Script Vetting & Calendar Synchronization",
-      quote: "Every 60 seconds of delay after an inquiry cuts show rates by 10%. We treat every homeowner lead as a live emergency."
+      quote: "Every 60 seconds of delay after an inquiry cuts show rates by 10%. We treat every booked estimate inquiry as a live priority."
     },
     {
       name: "Elena Rostova",
@@ -88,7 +88,7 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
       credential: "Cold Infrastructure & CRM API Engineer",
       bio: "Architects our multi-domain secondary email servers, dedicated IP pools, SPF/DKIM/DMARC deliverability matrix, and 60-day automated homeowner reactivation workflows. Keeps primary domains 100% insulated from burn.",
       focus: "Deliverability Protocols, Webhooks & Pipeline Automation",
-      quote: "Most leads don't buy on day one. Our automated 60-day nurture infrastructure reclaims 15% to 20% of past dead leads at zero ad cost."
+      quote: "Most inquiries don't book on day one. Our 60-day follow-up infrastructure converts 15% to 20% of delayed inquiries into booked estimate appointments."
     }
   ];
 
@@ -120,7 +120,7 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
     {
       number: "04",
       title: "180-Second Telephony SLA",
-      subtitle: "Institutional-Grade Speed To Lead",
+      subtitle: "Institutional-Grade Response Speed",
       desc: "Contractors are usually on roofs or job sites and cannot answer inbound inquiries immediately. Our dedicated setter desk dials every qualified submission in under 3 minutes, vets the budget and decision-makers, and drops the appointment directly onto your schedule.",
       metric: "< 180s Dial Time",
       proof: "Audited telephony logs with verified time-stamped call records."
@@ -166,7 +166,7 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
       lead: "An exhaustive field report analyzing why traditional 6-month marketing retainers have experienced an 82% churn rate in the trade sector, and how performance-based acquisition is reshaping home services economics.",
       takeaways: [
         "Retainer agencies suffer structural misalignment by decoupling billing from client show-ups",
-        "Shared lead aggregators (Angi/Thumbtack) degrade margins via multi-contractor bidding wars",
+        "Shared quote directories (Angi/Thumbtack) degrade margins via multi-contractor bidding wars",
         "Exclusive pay-per-shown appointments represent the only stable vector for predictable crew scale"
       ]
     }
@@ -261,7 +261,7 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
                 Verified Show Rate
               </div>
               <div className="text-[10px] text-[#6f879c] font-sans mt-0.5">
-                Two-Way SMS Nurture
+                Phone Show Confirmation
               </div>
             </div>
 
@@ -405,11 +405,11 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
                     <ul className="space-y-3.5 text-xs text-[#8e9aa8] font-sans">
                       <li className="flex items-start gap-2.5">
                         <span className="text-[#ff6b6b] font-bold mt-0.5">✕</span>
-                        <span><strong>$3,000–$6,000 monthly upfront retainer</strong> billed regardless of whether you get 1 lead or 50 leads.</span>
+                        <span><strong>$3,000–$6,000 monthly upfront retainer</strong> billed regardless of whether you get 1 inquiry or 50 inquiries.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-[#ff6b6b] font-bold mt-0.5">✕</span>
-                        <span><strong>Zero setter support:</strong> Leads dumped as raw form notifications into an unmonitored email inbox.</span>
+                        <span><strong>Zero setter support:</strong> Unscreened inquiries dumped as raw form notifications into an unmonitored email inbox.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="text-[#ff6b6b] font-bold mt-0.5">✕</span>
@@ -747,7 +747,7 @@ export const CompanyPage: React.FC<CompanyPageProps> = ({
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-white/[0.06] border border-white/10 text-white font-sans font-medium text-xs sm:text-sm uppercase tracking-[0.08em] hover:bg-white/[0.12] transition-all cursor-pointer backdrop-blur-md"
                 >
                   <PhoneCall className="w-4 h-4 text-blue-400" />
-                  <span>Talk to a Lead Specialist</span>
+                  <span>Talk to an Appointment Specialist</span>
                 </button>
               )}
             </div>

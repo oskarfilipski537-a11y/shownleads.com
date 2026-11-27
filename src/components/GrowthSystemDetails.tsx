@@ -37,8 +37,8 @@ export const GrowthSystemDetails: React.FC<GrowthSystemDetailsProps> = ({
     },
     {
       icon: Workflow,
-      title: "Automatic Reminders",
-      desc: "Automatic texts and emails make sure homeowners remember your appointment."
+      title: "Appointment Preparation",
+      desc: "Clear scheduling confirmations make sure booked estimate appointments are ready when your team arrives."
     },
     {
       icon: TrendingUp,

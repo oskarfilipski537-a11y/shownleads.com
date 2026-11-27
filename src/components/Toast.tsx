@@ -65,7 +65,7 @@ export const Toast: React.FC<ToastProps> = ({
 
                 <div className="mt-2.5 pt-2 border-t border-white/5 flex items-center gap-2 text-[11px] text-[#6f879c] font-display">
                   <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse shadow-[0_0_8px_rgba(59,130,246,0.9)]" />
-                  <span className="text-blue-300">Expert Lead Strategist Assigned</span>
+                  <span className="text-blue-300">Expert Appointment Strategist Assigned</span>
                 </div>
               </div>
 

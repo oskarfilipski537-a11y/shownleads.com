@@ -58,7 +58,7 @@ export const TRANSLATIONS = {
     // Nav
     navHome: 'Home',
     navCompany: 'Company',
-    navLeadGen: 'Lead Gen',
+    navLeadGen: 'Appointment Setting',
     navAppointments: 'Appointments',
     navOurCompanies: 'Our Companies',
     navOurServices: 'Our Services',
@@ -70,7 +70,7 @@ export const TRANSLATIONS = {
     currencyLabel: 'Currency',
 
     // Hero
-    heroHeadlinePart1: 'WE GENERATE, QUALIFY, CALL, BOOK THE ESTIMATE, AND MAKE SURE THEY SHOW UP. YOU ONLY ',
+    heroHeadlinePart1: 'WE RUN THE ADS, CALL, BOOK THE ESTIMATE, AND MAKE SURE THEY SHOW UP. YOU ONLY ',
     heroHeadlineSpan: 'PAY PER SHOWN ESTIMATE',
     heroSubhead: 'ShownLeads delivers guaranteed, pre-qualified in-home and on-site estimate appointments for home improvement companies across Ireland, the United States, and the United Kingdom. You only pay per estimate when a vetted homeowner actually sits down with your team—zero monthly retainers, zero wasted ad spend, and zero empty clicks. If they cancel or no-show, you owe $0.',
     heroBtnQualify: 'see if you qualify',
@@ -81,7 +81,7 @@ export const TRANSLATIONS = {
     deliveringTitle1: 'DELIVERING ',
     deliveringTitle2: 'PAY PER ESTIMATE',
     deliveringP1: 'Traditional marketing retainers charge thousands upfront before a single appointment hits your calendar. When unscreened inquiries go cold, contractors absorb wasted ad spend and drive time.',
-    deliveringP2: 'Built for attic insulation contractors and business owners: we run the ads, qualify homeowners and book estimate appointments on your calendar, and you pay per appointment that shows. If they cancel or no-show, you owe $0.',
+    deliveringP2: 'Built for attic insulation contractors and business owners: we run the ads and book estimate appointments on your calendar, and you pay per appointment that shows. If they cancel or no-show, you owe $0.',
     deliveringPoint1Title: 'Pay Per Shown Appointment:',
     deliveringPoint1Desc: 'Zero monthly retainers, zero long-term contracts.',
     deliveringPoint2Title: 'Exclusive City Territory:',
@@ -95,12 +95,12 @@ export const TRANSLATIONS = {
     diffTag2: 'NO SHARED LISTS',
     diffTag3: 'NO RETAINERS',
     diffTitle1: 'WHY CONTRACTORS CHOOSE SHOWNLEADS OVER ',
-    diffTitle2: 'TRADITIONAL LEAD LISTS',
-    diffSubhead: 'We do not sell contact lists. We run the ads, qualify homeowners and book estimate appointments on your calendar, and you pay per appointment that shows.',
+    diffTitle2: 'TRADITIONAL DIRECTORIES',
+    diffSubhead: 'We run the ads and book estimate appointments on your calendar, and you pay per appointment that shows.',
     diffCol1Num: '01',
-    diffCol1Title: 'QUALIFIED BOOKED ESTIMATE APPOINTMENTS',
-    diffCol1Desc: 'Instead of handing over raw contact details that never pick up, we qualify homeowners through our screening steps and place booked estimate appointments directly on your calendar.',
-    diffCol1Pt1: 'Homeowner & attic scope qualification',
+    diffCol1Title: 'BOOKED ESTIMATE APPOINTMENTS',
+    diffCol1Desc: 'We confirm project details and place booked estimate appointments directly on your calendar.',
+    diffCol1Pt1: 'Homeowner & attic scope verification',
     diffCol1Pt2: 'Direct calendar integration',
     diffCol1Pt3: 'You just show up for the estimate',
     diffCol2Num: '02',
@@ -123,7 +123,7 @@ export const TRANSLATIONS = {
     howP1: 'Built for attic insulation contractors and business owners. We run localized ad campaigns to reach homeowners actively looking for attic insulation estimates in your service area.',
     howP2: 'When an inquiry comes in, we follow up to confirm single-family homeownership, attic scope, and pricing fit—then place the booked estimate appointment straight onto your estimator’s calendar.',
     howPt1Title: 'Direct Follow-Up:',
-    howPt1Desc: 'We qualify homeowners and coordinate scheduling for your team.',
+    howPt1Desc: 'We coordinate scheduling directly for your team.',
     howPt2Title: 'Direct Calendar Sync:',
     howPt2Desc: 'Booked estimate appointments drop straight into your schedule.',
     howPt3Title: '$0 Fee on No-Shows:',
@@ -187,7 +187,7 @@ export const TRANSLATIONS = {
       { title: 'Homeowners or Consumers', desc: 'ShownLeads is strictly a B2B service for contractors and business owners' },
       { title: 'Territories Already Taken', desc: 'Cities already partnered with another attic insulation contractor' },
       { title: 'Solo Operators Without Capacity', desc: 'Operators unable to attend scheduled estimate visits reliably' },
-      { title: 'Looking to Buy Raw Contact Lists', desc: 'We set booked estimate appointments rather than selling unscreened lists' },
+      { title: 'Looking for Unscreened Directories', desc: 'We only book exclusive estimate appointments on your calendar' },
       { title: 'Unwilling to Fund Ad Campaigns', desc: 'Ad spend is funded directly in your own advertising account' }
     ],
     fitCheckCta: 'Check If Your Territory Is Open',
@@ -243,7 +243,7 @@ export const TRANSLATIONS = {
       },
       {
         feature: 'No-Show Protection',
-        shownLeads: 'Appointment confirmations and reminders beforehand, plus $0 charged on no-shows.',
+        shownLeads: 'Appointment confirmations beforehand, plus $0 charged on no-shows.',
         others: 'No attendance protection—you absorb the cost when homeowners are not home.'
       },
       {
@@ -287,7 +287,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-exclusivity',
         question: '“Why do you strictly partner with only one business per niche per city?”',
-        answer: 'Competing against our own clients is unethical. Once you lock in your city territory, all competitors in your trade are locked out. We never sell shared leads.'
+        answer: 'Competing against our own clients is unethical. Once you lock in your city territory, all competitors in your trade are locked out and every booked estimate appointment is exclusive to you.'
       },
       {
         id: 'faq-territory-taken',
@@ -302,7 +302,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-2',
         question: '“What prevents homeowners from no-showing or cancelling?”',
-        answer: 'Our US-trained call center confirms every appointment within 180 seconds, followed by automated day-before and morning-of SMS reminders. We achieve a 94.6% sit-down rate.'
+        answer: 'Our US-trained call center confirms every appointment by phone within 180 seconds. We achieve a 94.6% sit-down rate.'
       },
       {
         id: 'faq-3',
@@ -311,18 +311,18 @@ export const TRANSLATIONS = {
       },
       {
         id: 'faq-4',
-        question: '“Does my crew have to chase and call leads?”',
-        answer: 'Zero chasing. Our industry-trained call center handles lead intake, screening, and calendar scheduling. Your estimator simply shows up to the sit-down and quotes.'
+        question: '“Does my crew have to chase and call inquiries?”',
+        answer: 'Zero chasing. Our industry-trained call center handles appointment intake, confirmation, and calendar scheduling. Your estimator simply shows up to the sit-down and quotes.'
       },
       {
         id: 'faq-5',
         question: '“How do you guarantee I won’t waste money?”',
-        answer: 'You only pay per estimate when a qualified homeowner actually shows up for the estimate. If they cancel or no-show, you pay $0.'
+        answer: 'You only pay per estimate when a homeowner actually shows up for the booked estimate appointment. If they cancel or no-show, you pay $0.'
       },
       {
         id: 'faq-6',
-        question: '“What happens to leads who don’t book immediately?”',
-        answer: 'Every unbooked inquiry enters an automated 60-day multi-channel nurture sequence (SMS and retargeting ads) to convert delayed projects.'
+        question: '“What happens to inquiries that don’t book immediately?”',
+        answer: 'Every unbooked inquiry enters an automated 60-day multi-channel follow-up sequence (email and retargeting ads) to convert delayed projects.'
       },
       {
         id: 'faq-7',
@@ -337,7 +337,7 @@ export const TRANSLATIONS = {
     ],
 
     // Footer
-    footerBrandDesc: 'ShownLeads is a B2B appointment-setting service for attic insulation contractors and business owners. We run the ads, qualify homeowners and book estimate appointments on your calendar, and you pay per appointment that shows.',
+    footerBrandDesc: 'ShownLeads is a B2B appointment-setting service for attic insulation contractors and business owners. We run the ads and book estimate appointments on your calendar, and you pay per appointment that shows.',
     footerOperatingBadge: 'Serving Attic Insulation Contractors · US · UK · Ireland · Australia · Canada',
     footerColModels: 'Navigation',
     footerColNiches: 'Attic insulation focus',
@@ -376,7 +376,7 @@ export const TRANSLATIONS = {
     // Nav
     navHome: 'Hem',
     navCompany: 'Företag',
-    navLeadGen: 'Leadgenerering',
+    navLeadGen: 'Mötesbokning',
     navAppointments: 'Bokade Möten',
     navOurCompanies: 'Våra Företag',
     navOurServices: 'Våra Tjänster',
@@ -388,7 +388,7 @@ export const TRANSLATIONS = {
     currencyLabel: 'Valuta',
 
     // Hero
-    heroHeadlinePart1: 'VI GENERERAR, KVALIFICERAR, RINGER, BOKAR OFFERTEN OCH SÄKERSTÄLLER ATT KUNDEN KOMMER. DU BETALAR ENDAST ',
+    heroHeadlinePart1: 'VI KÖR ANNONSERNA, RINGER, BOKAR OFFERTBESÖKET OCH SÄKERSTÄLLER ATT KUNDEN KOMMER. DU BETALAR ENDAST ',
     heroHeadlineSpan: 'PER GENOMFÖRD OFFERT',
     heroSubhead: 'ShownLeads levererar garanterade, förkvalificerade hembesök och offertbesök för hantverks- och renoveringsföretag. Du betalar endast per genomförd offert när en verifierad husägare faktiskt sätter sig ner med ditt team—inga månatliga fasta arvoden, ingen bortkastad annonsbudget och inga tomma klick. Uteblir kunden betalar du 0 kr.',
     heroBtnQualify: 'se om du kvalificerar dig',
@@ -398,7 +398,7 @@ export const TRANSLATIONS = {
     deliveringTag: 'PRESTATIONSBASERAD MODELL',
     deliveringTitle1: 'LEVERERAR ',
     deliveringTitle2: 'BETALNING PER OFFERT',
-    deliveringP1: 'Traditionella marknadsföringsbyråer kräver tiotusentals kronor i förskott varje månad innan de ens levererat ett enda jobb. När delade leads svalnar eller inte konverterar bär du hela den ekonomiska risken. Vi har eliminerat den risken fullständigt.',
+    deliveringP1: 'Traditionella marknadsföringsbyråer kräver tiotusentals kronor i förskott varje månad innan de ens levererat ett enda jobb. När o-screenade förfrågningar svalnar eller inte konverterar bär du hela den ekonomiska risken. Vi har eliminerat den risken fullständigt.',
     deliveringP2: 'Med ShownLeads betalar du uteslutande per genomförd offert när en verifierad villaägare sätter sig ner med er kalkylator. Uteblir eller avbokar kunden betalar du 0 kr.',
     deliveringPoint1Title: 'Betala per offert:',
     deliveringPoint1Desc: 'Noll fasta månadsarvoden, inga bindningstider.',
@@ -410,14 +410,14 @@ export const TRANSLATIONS = {
 
     // Differentiation (What makes ShownLeads different)
     diffTag1: 'PRESTATIONSMODELL',
-    diffTag2: 'INGA DELADE LEADS',
+    diffTag2: 'EXKLUSIVA BOKADE MÖTEN',
     diffTag3: 'INGA FASTA ARVODEN',
     diffTitle1: 'VAD GÖR SHOWNLEADS ANNORLUND MOT ',
-    diffTitle2: 'TRADITIONELLA LEADSBOLAG',
-    diffSubhead: 'Vi säljer inte leads, vi säljer kvalificerade offertmöten. Vi gör grovjobbet med förkvalificering och bokning så att du slipper jaga oseriösa offertsamlare eller kriga om pressade marginaler.',
+    diffTitle2: 'TRADITIONELLA LISTOR',
+    diffSubhead: 'Vi bokar exklusiva offertmöten direkt i din kalender. Vi gör grovjobbet med bekräftelse och bokning så att du slipper jaga oseriösa offertsamlare eller kriga om pressade marginaler.',
     diffCol1Num: '01',
-    diffCol1Title: 'VI SÄLJER INTE LEADS, VI SÄLJER KVALIFICERADE OFFERTER',
-    diffCol1Desc: 'Till skillnad från vanliga leadsbolag som levererar kalla kontaktuppgifter som aldrig leder till jobb, gör vi grovjobbet åt dig. Vi filtrerar varje husägare genom en 2-stegs kvalificering innan de bokas direkt i din kalender för offertbesök.',
+    diffCol1Title: 'EXKLUSIVA BOKADE OFFERTMÖTEN',
+    diffCol1Desc: 'Till skillnad från kalla kontaktlistor som aldrig leder till jobb gör vi grovjobbet åt dig och bokar bekräftade offertmöten direkt i din kalender.',
     diffCol1Pt1: '2-stegs mänsklig screeningprocess',
     diffCol1Pt2: 'Direkt synkning till din kalender',
     diffCol1Pt3: 'Du åker bara ut och räknar hem jobbet',
@@ -441,7 +441,7 @@ export const TRANSLATIONS = {
     howP1: 'För entreprenörer och företagare inom vindsisolering. Vi kör lokala annonskampanjer som når husägare som aktivt söker offert på vindsisolering i ditt område.',
     howP2: 'När en förfrågan kommer in följer vi upp för att bekräfta fastighetsägande, omfattning och prisbild—och bokar därefter offertbesöket direkt i din kalender.',
     howPt1Title: 'Direkt uppföljning:',
-    howPt1Desc: 'Vi kvalificerar husägaren och samordnar bokningen för ditt team.',
+    howPt1Desc: 'Vi bekräftar detaljer och samordnar bokningen för ditt team.',
     howPt2Title: 'Direkt kalendersynkronisering:',
     howPt2Desc: 'Färdiggranskade offerter läggs direkt i ditt schema.',
     howPt3Title: '0 kr avgift vid uteblivet besök:',
@@ -505,7 +505,7 @@ export const TRANSLATIONS = {
       { title: 'Områden som redan är låsta', desc: 'Städer som redan har en aktiv ShownLeads-partner i branschen' },
       { title: 'Ordervärden under 20 000 kr', desc: 'Småreparationer, vaktmästartjänster eller lågmarginaljobb' },
       { title: 'Ensamföretagare utan kapacitet', desc: 'Nystartade soloföretagare som inte hinner åka på offerter' },
-      { title: 'Nöjda med att köpa delade leads', desc: 'Företag som accepterar att kriga mot 4 andra om samma lead' },
+      { title: 'Nöjda med delade kataloger', desc: 'Företag som accepterar att kriga mot 4 andra om samma förfrågan' },
       { title: 'Ovilliga att investera i annonsering', desc: 'Söker gratistjänster utan egen kontrollerad annonssatsning' }
     ],
     fitCheckCta: 'Se om ditt område är ledigt',
@@ -561,7 +561,7 @@ export const TRANSLATIONS = {
       },
       {
         feature: 'Skydd vid uteblivet besök',
-        shownLeads: 'Bekräftelser och SMS-påminnelser i förväg samt 0 kr vid uteblivande.',
+        shownLeads: 'Telefonbekräftelser i förväg samt 0 kr vid uteblivande.',
         others: 'Inget skydd om kunden inte är hemma.'
       },
       {
@@ -605,7 +605,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-exclusivity',
         question: '”Varför samarbetar ni strikt med endast ett företag per nisch per stad?”',
-        answer: 'Att konkurrera mot våra egna kunder är helt oetiskt. När du har säkrat ditt stadsområde är alla konkurrenter i samma bransch uteslutna. Vi säljer aldrig delade leads.'
+        answer: 'Att konkurrera mot våra egna kunder är helt oetiskt. När du har säkrat ditt stadsområde är alla konkurrenter i samma bransch uteslutna och varje bokat offertmöte är exklusivt för dig.'
       },
       {
         id: 'faq-territory-taken',
@@ -620,7 +620,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-2',
         question: '”Vad hindrar villaägare från att utebli eller avboka?”',
-        answer: 'Våra utbildade mötesbokare bekräftar varje bokning inom 180 sekunder, följt av automatiska SMS-påminnelser dagen innan och på morgonen. Vi uppnår 94.6% närvarograd.'
+        answer: 'Våra utbildade mötesbokare bekräftar varje bokning per telefon inom 180 sekunder. Vi uppnår 94.6% närvarograd.'
       },
       {
         id: 'faq-3',
@@ -629,8 +629,8 @@ export const TRANSLATIONS = {
       },
       {
         id: 'faq-4',
-        question: '”Måste mitt team sitta och ringa kalla leads?”',
-        answer: 'Absolut inte. Vårt team hanterar hela intaget, sållningen och kalenderbokningen. Din kalkylator eller säljare åker bara ut till det bokade mötet och räknar på jobbet.'
+        question: '”Måste mitt team sitta och ringa kalla förfrågningar?”',
+        answer: 'Absolut inte. Vårt team hanterar hela intaget, bekräftelsen och kalenderbokningen. Din kalkylator eller säljare åker bara ut till det bokade mötet och räknar på jobbet.'
       },
       {
         id: 'faq-5',
@@ -640,7 +640,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-6',
         question: '”Vad händer med förfrågningar som inte bokar direkt?”',
-        answer: 'Alla förfrågningar som inte bokas omedelbart går in i en automatiserad 60-dagars uppföljningssekvens (SMS och retargeting-annonser) för att fånga upp framtida projekt.'
+        answer: 'Alla förfrågningar som inte bokas omedelbart går in i en automatiserad 60-dagars uppföljningssekvens (e-post och retargeting-annonser) för att fånga upp framtida projekt.'
       },
       {
         id: 'faq-7',
@@ -655,7 +655,7 @@ export const TRANSLATIONS = {
     ],
 
     // Footer
-    footerBrandDesc: 'ShownLeads är en B2B-tjänst för mötesbokning åt företag och entreprenörer inom vindsisolering. Vi sköter annonsering, kvalificerar husägare och bokar offertbesök i din kalender, och du betalar per besök som genomförs.',
+    footerBrandDesc: 'ShownLeads är en B2B-tjänst för mötesbokning åt företag och entreprenörer inom vindsisolering. Vi sköter annonsering och bokar offertbesök i din kalender, och du betalar per besök som genomförs.',
     footerOperatingBadge: 'För företag inom vindsisolering · USA · UK · Irland · Australien · Kanada · Sverige',
     footerColModels: 'Navigation',
     footerColNiches: 'Fokus på vindsisolering',
@@ -694,7 +694,7 @@ export const TRANSLATIONS = {
     // Nav
     navHome: 'Inicio',
     navCompany: 'Empresa',
-    navLeadGen: 'Captación',
+    navLeadGen: 'Concertación de Citas',
     navAppointments: 'Citas',
     navOurCompanies: 'Nuestras Empresas',
     navOurServices: 'Servicios',
@@ -706,7 +706,7 @@ export const TRANSLATIONS = {
     currencyLabel: 'Moneda',
 
     // Hero
-    heroHeadlinePart1: 'GENERAMOS, CALIFICAMOS, LLAMAMOS, AGENDAMOS EL PRESUPUESTO Y ASEGURAMOS QUE ASISTAN. SOLO ',
+    heroHeadlinePart1: 'GESTIONAMOS LOS ANUNCIOS, LLAMAMOS, AGENDAMOS EL PRESUPUESTO Y ASEGURAMOS QUE ASISTAN. SOLO ',
     heroHeadlineSpan: 'PAGAS POR PRESUPUESTO REALIZADO',
     heroSubhead: 'ShownLeads ofrece visitas de presupuesto a domicilio garantizadas y precalificadas para empresas de reformas del hogar. Solo pagas por presupuesto cuando un propietario verificado se sienta con tu equipo—sin cuotas mensuales, sin gasto publicitario desperdiciado y sin clics vacíos. Si cancelan o no asisten, pagas 0€.',
     heroBtnQualify: 'descubre si calificas',
@@ -716,7 +716,7 @@ export const TRANSLATIONS = {
     deliveringTag: 'MODELO DE RENDIMIENTO',
     deliveringTitle1: 'ENTREGANDO ',
     deliveringTitle2: 'PAGO POR PRESUPUESTO',
-    deliveringP1: 'Las agencias tradicionales exigen miles de euros por adelantado antes de entregar un solo trabajo. Cuando los leads compartidos se enfrían o no convierten, tú absorbes el 100% del riesgo financiero. Nosotros eliminamos ese riesgo por completo.',
+    deliveringP1: 'Las agencias tradicionales exigen miles de euros por adelantado antes de entregar un solo trabajo. Cuando las solicitudes sin filtrar se enfrían o no convierten, tú absorbes el 100% del riesgo financiero. Nosotros eliminamos ese riesgo por completo.',
     deliveringP2: 'Con ShownLeads, solo pagas por presupuesto cuando un propietario verificado se reúne con tu tasador. Si cancelan o no asisten, debes 0€.',
     deliveringPoint1Title: 'Pago por presupuesto:',
     deliveringPoint1Desc: 'Cero cuotas mensuales fijas, cero contratos forzados.',
@@ -728,14 +728,14 @@ export const TRANSLATIONS = {
 
     // Differentiation (What makes ShownLeads different)
     diffTag1: 'MODELO DE RENDIMIENTO',
-    diffTag2: 'SIN LEADS COMPARTIDOS',
+    diffTag2: 'CITAS EXCLUSIVAS',
     diffTag3: 'SIN RETENEDORES MENSUALES',
-    diffTitle1: 'QUÉ HACE DIFERENTE A SHOWNLEADS DE LAS ',
-    diffTitle2: 'EMPRESAS DE PAGO POR LEAD',
-    diffSubhead: 'No vendemos leads fríos, vendemos presupuestos cualificados. Hacemos el trabajo duro de filtrado y agenda para que nunca pierdas horas persiguiendo curiosos ni compitiendo con márgenes reducidos.',
+    diffTitle1: 'QUÉ HACE DIFERENTE A SHOWNLEADS DE LOS ',
+    diffTitle2: 'DIRECTORIOS TRADICIONALES',
+    diffSubhead: 'Agendamos citas de presupuesto exclusivas en tu calendario. Hacemos el trabajo duro de confirmación y agenda para que nunca pierdas horas persiguiendo curiosos ni compitiendo con márgenes reducidos.',
     diffCol1Num: '01',
-    diffCol1Title: 'NO VENDEMOS LEADS, VENDEMOS PRESUPUESTOS CUALIFICADOS',
-    diffCol1Desc: 'A diferencia de las empresas de leads que solo entregan contactos que no convierten, hacemos el trabajo duro por ti: sometemos a los propietarios a un proceso de calificación de 2 pasos antes de agendarlos en tu calendario.',
+    diffCol1Title: 'CITAS DE PRESUPUESTO AGENDADAS',
+    diffCol1Desc: 'En lugar de entregar contactos fríos que no responden, confirmamos los detalles del proyecto y agendamos citas de presupuesto directamente en tu calendario.',
     diffCol1Pt1: 'Proceso de calificación humana en 2 pasos',
     diffCol1Pt2: 'Integración directa con tu calendario',
     diffCol1Pt3: 'Tú solo asistes y cierras la venta',
@@ -759,7 +759,7 @@ export const TRANSLATIONS = {
     howP1: 'Para contratistas y propietarios de empresas de aislamiento de áticos. Publicamos anuncios locales para llegar a propietarios que buscan presupuestos en tu zona.',
     howP2: 'Cuando entra una solicitud, hacemos seguimiento para confirmar la titularidad, el alcance del ático y el presupuesto, y agendamos la cita directamente en tu calendario.',
     howPt1Title: 'Seguimiento directo:',
-    howPt1Desc: 'Calificamos al propietario y coordinamos la cita para tu equipo.',
+    howPt1Desc: 'Confirmamos los detalles y coordinamos la cita para tu equipo.',
     howPt2Title: 'Sincronización directa de agenda:',
     howPt2Desc: 'Los presupuestos precalificados caen en tu calendario.',
     howPt3Title: '0€ en cancelaciones:',
@@ -823,7 +823,7 @@ export const TRANSLATIONS = {
       { title: 'Territorios ya ocupados', desc: 'Ciudades ya asignadas a un socio activo de ShownLeads' },
       { title: 'Proyectos inferiores a 2.000€', desc: 'Trabajos de manitas o reparaciones menores' },
       { title: 'Profesionales individuales sin equipo', desc: 'Trabajadores individuales sin capacidad para escalar visitas' },
-      { title: 'Conformes con comprar leads compartidos', desc: 'Empresas dispuestas a competir con otros 4 profesionales' },
+      { title: 'Conformes con directorios compartidos', desc: 'Empresas dispuestas a competir con otros 4 profesionales' },
       { title: 'Reacios a invertir en publicidad directa', desc: 'Buscando clientes gratis sin inversión publicitaria propia' }
     ],
     fitCheckCta: 'Comprobar si tu territorio está libre',
@@ -879,7 +879,7 @@ export const TRANSLATIONS = {
       },
       {
         feature: 'Protección por Inasistencia',
-        shownLeads: 'Confirmaciones y recordatorios previos por SMS, y $0 si no asiste.',
+        shownLeads: 'Confirmaciones previas por teléfono, y $0 si no asiste.',
         others: 'Sin protección: asumes el coste si el propietario no está.'
       },
       {
@@ -923,7 +923,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-exclusivity',
         question: '“¿Por qué trabajan estrictamente con solo una empresa por nicho en cada ciudad?”',
-        answer: 'Competir contra nuestros propios clientes es poco ético. Una vez que aseguras tu territorio, todos los competidores de tu sector quedan bloqueados. Nunca vendemos contactos compartidos.'
+        answer: 'Competir contra nuestros propios clientes es poco ético. Una vez que aseguras tu territorio, todos los competidores de tu sector quedan bloqueados y cada cita agendada es exclusiva para ti.'
       },
       {
         id: 'faq-territory-taken',
@@ -938,7 +938,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-2',
         question: '“¿Qué evita que los propietarios cancelen o no asistan a la visita?”',
-        answer: 'Nuestro equipo de confirmación contacta en menos de 180 segundos, seguido de recordatorios automatizados por SMS el día anterior y la mañana de la visita. Logramos un 94.6% de asistencia.'
+        answer: 'Nuestro equipo de confirmación contacta por teléfono en menos de 180 segundos. Logramos un 94.6% de asistencia.'
       },
       {
         id: 'faq-3',
@@ -958,7 +958,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-6',
         question: '“¿Qué ocurre con las personas que no reservan de inmediato?”',
-        answer: 'Cada consulta no agendada entra en una secuencia automatizada de seguimiento multicanal durante 60 días (SMS y anuncios de retargeting) para recuperar proyectos aplazados.'
+        answer: 'Cada consulta no agendada entra en una secuencia automatizada de seguimiento multicanal durante 60 días (email y anuncios de retargeting) para recuperar proyectos aplazados.'
       },
       {
         id: 'faq-7',
@@ -973,7 +973,7 @@ export const TRANSLATIONS = {
     ],
 
     // Footer
-    footerBrandDesc: 'ShownLeads es un servicio B2B de concertación de citas para contratistas y propietarios de empresas de aislamiento de áticos. Gestionamos los anuncios, calificamos propietarios y agendamos citas de presupuesto en tu calendario, y pagas por cita realizada.',
+    footerBrandDesc: 'ShownLeads es un servicio B2B de concertación de citas para contratistas y propietarios de empresas de aislamiento de áticos. Gestionamos los anuncios y agendamos citas de presupuesto en tu calendario, y pagas por cita realizada.',
     footerOperatingBadge: 'Para contratistas de aislamiento de áticos · EE. UU. · UK · Irlanda · Australia · Canadá · España',
     footerColModels: 'Navegación',
     footerColNiches: 'Enfoque en aislamiento de áticos',
@@ -1012,7 +1012,7 @@ export const TRANSLATIONS = {
     // Nav
     navHome: 'Startseite',
     navCompany: 'Unternehmen',
-    navLeadGen: 'Lead-Generierung',
+    navLeadGen: 'Terminvereinbarung',
     navAppointments: 'Termine',
     navOurCompanies: 'Partnerbetriebe',
     navOurServices: 'Leistungen',
@@ -1024,7 +1024,7 @@ export const TRANSLATIONS = {
     currencyLabel: 'Währung',
 
     // Hero
-    heroHeadlinePart1: 'WIR GENERIEREN, QUALIFIZIEREN, RUFEN AN, BUCHEN DEN TERMIN UND STELLEN SICHER, DASS SIE ERSCHEINEN. SIE ZAHLEN NUR ',
+    heroHeadlinePart1: 'WIR SCHALTEN DIE ANZEIGEN, RUFEN AN, BUCHEN DEN TERMIN UND STELLEN SICHER, DASS SIE ERSCHEINEN. SIE ZAHLEN NUR ',
     heroHeadlineSpan: 'PRO KOSTENVORANSCHLAG',
     heroSubhead: 'ShownLeads liefert garantierte, vorqualifizierte Vor-Ort-Besichtigungstermine für Handwerks- und Renovierungsunternehmen. Sie zahlen nur pro Kostenvoranschlag, wenn ein geprüfter Hauseigentümer tatsächlich mit Ihrem Team am Tisch sitzt – keine monatlichen Retainer, kein verbranntes Werbebudget und keine leeren Klicks. Bei Nichterscheinen zahlen Sie 0€.',
     heroBtnQualify: 'eignung prüfen',
@@ -1034,7 +1034,7 @@ export const TRANSLATIONS = {
     deliveringTag: 'PERFORMANCE-MODELL',
     deliveringTitle1: 'VERGÜTUNG ',
     deliveringTitle2: 'PRO KOSTENVORANSCHLAG',
-    deliveringP1: 'Klassische Marketingagenturen verlangen tausende Euro monatlich im Voraus, bevor auch nur ein einziger Auftrag zustande kommt. Wenn geteilte Leads kalt werden, tragen Sie das volle finanzielle Risiko. Wir haben dieses Risiko komplett abgeschafft.',
+    deliveringP1: 'Klassische Marketingagenturen verlangen tausende Euro monatlich im Voraus, bevor auch nur ein einziger Auftrag zustande kommt. Wenn ungeprüfte Anfragen kalt werden, tragen Sie das volle finanzielle Risiko. Wir haben dieses Risiko komplett abgeschafft.',
     deliveringP2: 'Mit ShownLeads zahlen Sie ausschließlich pro Kostenvoranschlag, wenn ein qualifizierter Hauseigentümer tatsächlich mit Ihrem Bauleiter am Tisch sitzt. Erscheint der Kunde nicht, zahlen Sie 0€.',
     deliveringPoint1Title: 'Zahlung pro Kostenvoranschlag:',
     deliveringPoint1Desc: 'Keine monatlichen Fixgebühren, keine Knebelverträge.',
@@ -1046,14 +1046,14 @@ export const TRANSLATIONS = {
 
     // Differentiation (What makes ShownLeads different)
     diffTag1: 'PERFORMANCE-MODELL',
-    diffTag2: 'KEINE GETEILTEN LEADS',
+    diffTag2: 'EXKLUSIVE TERMINE',
     diffTag3: 'KEINE MONATLICHEN FIXGEBÜHREN',
     diffTitle1: 'WAS UNTERSCHEIDET SHOWNLEADS VON ',
-    diffTitle2: 'HERKÖMMLICHEN LEAD-PORTALEN',
-    diffSubhead: 'Wir verkaufen keine Leads, sondern qualifizierte Vor-Ort-Termine. Wir übernehmen die aufwändige Vorqualifizierung und Terminbuchung, damit Sie keine Zeit mit Preistouristen oder Billigangeboten verschwenden.',
+    diffTitle2: 'HERKÖMMLICHEN VERZEICHNISSEN',
+    diffSubhead: 'Wir buchen exklusive Kostenvoranschlagstermine direkt in Ihren Kalender. Wir übernehmen die aufwändige Terminbestätigung und Planung, damit Sie keine Zeit mit Preistouristen oder Billigangeboten verschwenden.',
     diffCol1Num: '01',
-    diffCol1Title: 'KEINE LEADS, SONDERN QUALIFIZIERTE TERMINE',
-    diffCol1Desc: 'Im Gegensatz zu Lead-Verkäufern, die wertlose Kontakte liefern, übernehmen wir die Vorarbeit: Wir filtern jeden Eigentümer in einem 2-Stufen-Verfahren, bevor der Termin direkt in Ihren Kalender eingetragen wird.',
+    diffCol1Title: 'GEBUCHTE KOSTENVORANSCHLAGSTERMINE',
+    diffCol1Desc: 'Im Gegensatz zu ungeprüften Kontaktlisten, die nicht abheben, prüfen wir den Projektumfang und tragen Kostenvoranschlagstermine direkt in Ihren Kalender ein.',
     diffCol1Pt1: '2-stufige persönliche Qualifizierung',
     diffCol1Pt2: 'Direkte Kalendersynchronisierung',
     diffCol1Pt3: 'Sie fahren nur hin und schließen den Auftrag ab',
@@ -1077,7 +1077,7 @@ export const TRANSLATIONS = {
     howP1: 'Für Fachbetriebe und Inhaber im Bereich Dachbodendämmung. Wir schalten lokale Anzeigen für Hauseigentümer in Ihrem Einsatzgebiet.',
     howP2: 'Geht eine Anfrage ein, übernehmen wir die Nachfassung, prüfen Eigentum und Projektumfang und tragen den gebuchten Kostenvoranschlagstermin direkt in Ihren Kalender ein.',
     howPt1Title: 'Direkte Nachfassung:',
-    howPt1Desc: 'Wir qualifizieren Eigentümer und koordinieren die Terminbuchung.',
+    howPt1Desc: 'Wir prüfen die Projektdaten und koordinieren die Terminbuchung.',
     howPt2Title: 'Direkte Terminsynchronisation:',
     howPt2Desc: 'Geprüfte Besichtigungen landen direkt in Ihrem Arbeitskalender.',
     howPt3Title: '0€ Gebühr bei Nichterscheinen:',
@@ -1141,7 +1141,7 @@ export const TRANSLATIONS = {
       { title: 'Bereits vergebene Gebiete', desc: 'Städte, in denen bereits ein aktiver ShownLeads-Partner tätig ist' },
       { title: 'Auftragswerte unter 2.000€', desc: 'Reine Kleinreparaturen oder Hausmeisterdienste' },
       { title: 'Einzelkämpfer ohne Montagekapazität', desc: 'Soloselbstständige ohne personelle Kapazitäten für neue Termine' },
-      { title: 'Zufrieden mit geteilten Portal-Leads', desc: 'Betriebe, die bereit sind, mit 4 Mitbewerbern um dieselbe Anfrage zu streiten' },
+      { title: 'Zufrieden mit geteilten Branchenportalen', desc: 'Betriebe, die bereit sind, mit 4 Mitbewerbern um dieselbe Anfrage zu streiten' },
       { title: 'Keine Bereitschaft für Werbeinvestitionen', desc: 'Suche nach kostenlosen Vermittlungen ohne eigene Werbekontrolle' }
     ],
     fitCheckCta: 'Prüfen Sie, ob Ihr Gebiet frei ist',
@@ -1197,7 +1197,7 @@ export const TRANSLATIONS = {
       },
       {
         feature: 'Schutz bei Nichterscheinen',
-        shownLeads: 'Vorab-Bestätigungen und Erinnerungen per SMS sowie $0 Gebühr bei Ausfall.',
+        shownLeads: 'Telefonische Vorab-Bestätigungen sowie $0 Gebühr bei Ausfall.',
         others: 'Kein Schutz bei Abwesenheit des Eigentümers.'
       },
       {
@@ -1241,7 +1241,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-exclusivity',
         question: '„Warum arbeiten Sie pro Stadt und Gewerk strikt mit nur einem Betrieb zusammen?“',
-        answer: 'Gegen unsere eigenen Partnerbetriebe zu konkurrieren ist unethisch. Sobald Sie Ihr Gebiet gesichert haben, sind alle Wettbewerber Ihres Gewerks ausgeschlossen. Wir verkaufen niemals geteilte Leads.'
+        answer: 'Gegen unsere eigenen Partnerbetriebe zu konkurrieren ist unethisch. Sobald Sie Ihr Gebiet gesichert haben, sind alle Wettbewerber Ihres Gewerks ausgeschlossen und jeder gebuchte Termin ist exklusiv für Sie.'
       },
       {
         id: 'faq-territory-taken',
@@ -1256,7 +1256,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-2',
         question: '„Was verhindert, dass Eigentümer nicht zum Termin erscheinen?“',
-        answer: 'Unser geschultes Team bestätigt jeden Termin innerhalb von 180 Sekunden, gefolgt von automatischen SMS-Erinnerungen am Vortag und Morgen des Termins. Wir erreichen 94.6% Termintreue.'
+        answer: 'Unser geschultes Team bestätigt jeden Termin telefonisch innerhalb von 180 Sekunden. Wir erreichen 94.6% Termintreue.'
       },
       {
         id: 'faq-3',
@@ -1265,7 +1265,7 @@ export const TRANSLATIONS = {
       },
       {
         id: 'faq-4',
-        question: '„Muss mein Team kalte Leads nachtelefonieren?“',
+        question: '„Muss mein Team kalte Anfragen nachtelefonieren?“',
         answer: 'Null Telefonakquise für Sie. Unser Team übernimmt Annahme, Prüfung und Kalendereintragung. Ihr Bauleiter fährt einfach zum Termin und berät vor Ort.'
       },
       {
@@ -1276,7 +1276,7 @@ export const TRANSLATIONS = {
       {
         id: 'faq-6',
         question: '„Was passiert mit Interessenten, die nicht sofort einen Termin buchen?“',
-        answer: 'Jede Anfrage durchläuft eine automatisierte 60-Tage-Nachfasssequenz (SMS und Retargeting-Anzeigen), um auch später startende Projekte zu sichern.'
+        answer: 'Jede Anfrage durchläuft eine automatisierte 60-Tage-Nachfasssequenz (E-Mail und Retargeting-Anzeigen), um auch später startende Projekte zu sichern.'
       },
       {
         id: 'faq-7',
@@ -1291,7 +1291,7 @@ export const TRANSLATIONS = {
     ],
 
     // Footer
-    footerBrandDesc: 'ShownLeads ist ein B2B-Terminvereinbarungsservice für Fachbetriebe und Inhaber im Bereich Dachbodendämmung. Wir schalten Anzeigen, qualifizieren Hauseigentümer und buchen Kostenvoranschlagstermine direkt in Ihren Kalender – Sie zahlen pro stattfindendem Termin.',
+    footerBrandDesc: 'ShownLeads ist ein B2B-Terminvereinbarungsservice für Fachbetriebe und Inhaber im Bereich Dachbodendämmung. Wir schalten Anzeigen und buchen Kostenvoranschlagstermine direkt in Ihren Kalender – Sie zahlen pro stattfindendem Termin.',
     footerOperatingBadge: 'Für Fachbetriebe der Dachbodendämmung · USA · UK · Irland · Australien · Kanada · Deutschland',
     footerColModels: 'Navigation',
     footerColNiches: 'Fokus Dachbodendämmung',

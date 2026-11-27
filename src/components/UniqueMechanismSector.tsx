@@ -154,7 +154,7 @@ const SERVICES: ServiceItem[] = [
     badge: '45s Dispatch',
     icon: Bot,
     description: 'Rapid-response setter workflows converting warm comments into booked dates.',
-    contractorBenefit: 'Locks appointments before the lead cools down or messages a competitor.',
+    contractorBenefit: 'Locks appointments before the inquiry cools down or messages a competitor.',
     spec: 'Human-in-the-Loop CRM + Calendar Sync'
   }
 ];
@@ -433,7 +433,7 @@ export const UniqueMechanismSector: React.FC<UniqueMechanismSectorProps> = ({ on
                     {automationService.name}
                   </h4>
                   <p className="text-xs text-[#fffdf9]/70 leading-relaxed max-w-2xl">
-                    {automationService.description} Rapid-response setter workflows convert both warm ad clicks and profile interactions into booked dates before leads cool down.
+                    {automationService.description} Rapid-response setter workflows convert both warm ad clicks and profile interactions into booked dates before inquiries cool down.
                   </p>
                 </div>
               </div>
@@ -445,7 +445,7 @@ export const UniqueMechanismSector: React.FC<UniqueMechanismSectorProps> = ({ on
                 </div>
                 <div className="px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-display flex items-center gap-1.5 font-semibold">
                   <Clock className="w-3.5 h-3.5" />
-                  <span>&lt;45s Speed to Lead</span>
+                  <span>&lt;45s Response Speed</span>
                 </div>
               </div>
             </div>

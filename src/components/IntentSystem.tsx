@@ -93,7 +93,7 @@ export const IntentSystem: React.FC = () => {
                   3. SETTER CALL &amp; SHOW
                 </div>
                 <h4 className="font-display text-lg text-[#fffdf9] font-normal mb-2">
-                  Speed to Lead in 180s
+                  Rapid Call Response in 180s
                 </h4>
                 <p className="text-xs text-[#fffdf9]/85 leading-relaxed font-normal">
                   Dedicated US-trained reps confirm project scope and lock appointments directly onto your route calendar.

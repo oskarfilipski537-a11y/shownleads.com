@@ -47,7 +47,7 @@ export const OurCompaniesPage: React.FC<OurCompaniesPageProps> = ({
       category: "trades",
       avgTicket: "$25,000 – $65,000",
       targetBuyer: "Suburban families needing additional bedrooms, home theaters, gym spaces, or rental income",
-      intentMechanism: "Square footage design calculator, 3D floor plan visualization lead magnets",
+      intentMechanism: "Square footage design calculator, 3D floor plan consultation tools",
       qualification: "Dry basement with minimum 7ft ceiling clearance, pre-approved financing or minimum $25k liquid budget",
       icon: "🏠"
     },
@@ -157,7 +157,7 @@ export const OurCompaniesPage: React.FC<OurCompaniesPageProps> = ({
       category: "professional",
       avgTicket: "$4,000 – $12,000 in loan fees",
       targetBuyer: "Pre-approved homebuyers, cash-out refi applicants, DSCR real estate investors",
-      intentMechanism: "Rate comparison quiz, DSCR cashflow calculator, purchase pre-approval lead engines",
+      intentMechanism: "Rate comparison quiz, DSCR cashflow calculator, purchase pre-approval booking flows",
       qualification: "Minimum 640+ credit score, verified household income, active purchase contract or property equity",
       icon: "💳"
     },
@@ -382,7 +382,7 @@ export const OurCompaniesPage: React.FC<OurCompaniesPageProps> = ({
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/[0.06] border border-white/10 text-white font-sans font-medium text-xs sm:text-sm uppercase tracking-[0.08em] hover:bg-white/[0.12] transition-all cursor-pointer backdrop-blur-md"
                 >
                   <PhoneCall className="w-4 h-4 text-blue-400" />
-                  <span>Talk to a Lead Specialist</span>
+                  <span>Talk to an Appointment Specialist</span>
                 </button>
               )}
             </div>

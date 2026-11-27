@@ -50,7 +50,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     type: "hard",
     options: [
       { id: "yes_fund", label: "Yes, 100%", sublabel: "Ready to deploy direct ad spend under our client-owned account" },
-      { id: "no_fund", label: "Not right now", sublabel: "Seeking organic leads only", isSoftDisqualifier: true }
+      { id: "no_fund", label: "Not right now", sublabel: "Seeking organic inquiries only", isSoftDisqualifier: true }
     ]
   }
 ];
@@ -119,7 +119,7 @@ export const COMPARISON_DATA: ComparisonRow[] = [
   {
     feature: "Territory Exclusivity",
     shownLeads: "Strict 1 partner per niche per city. Once claimed, all local competitors are locked out.",
-    others: "Zero exclusivity. Sells the exact same lead list to 3–5 competing contractors.",
+    others: "Zero exclusivity. Shares the exact same inquiries with 3–5 competing contractors.",
     shownLeadsHighlight: true
   },
   {
@@ -129,20 +129,20 @@ export const COMPARISON_DATA: ComparisonRow[] = [
     shownLeadsHighlight: true
   },
   {
-    feature: "Lead Quality",
+    feature: "Appointment Screening",
     shownLeads: "5-question survey vetting homeownership, budget, and project scope.",
     others: "Auto-fill forms full of renters, DIYers, and low-ticket tire-kickers.",
     shownLeadsHighlight: true
   },
   {
-    feature: "Speed to Lead",
+    feature: "Response Speed",
     shownLeads: "Trained setters call in under 180 seconds while your crew is on-site.",
     others: "Dumps raw spreadsheets for you to cold-call after 10 hours on the job site.",
     shownLeadsHighlight: true
   },
   {
     feature: "Show-Up Guarantee",
-    shownLeads: "94.6% sit-down rate with automated SMS reminders and route-lock confirmation.",
+    shownLeads: "94.6% sit-down rate with phone confirmation and route-lock verification.",
     others: "Zero show-up guarantee. You pay whether the homeowner is home or not.",
     shownLeadsHighlight: true
   },
@@ -168,7 +168,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     metricLabel: "Closed in First 30 Days",
     avatarInitials: "MC",
     specificResult: "32 shown estimates · 11 closed jobs ($285k acquired)",
-    quote: "ShownLeads completely filled our calendar with high-budget homeowners. We closed 11 full kitchen renovations in our first month without touching a cold lead.",
+    quote: "Booked estimate appointments filled our calendar with high-budget homeowners. We closed 11 full kitchen renovations in our first month without touching a cold inquiry.",
     ticketSize: "$25,000+ Average Kitchen",
     timeframe: "First 30 Days",
     stats: {
@@ -177,7 +177,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
       ticketValue: "$285,000"
     },
     beforeStatus: [
-      "Wasted hours calling internet leads who never picked up the phone",
+      "Wasted hours calling internet inquiries who never picked up the phone",
       "Drove to houses only to find out people had zero budget to renovate"
     ],
     afterStatus: [
@@ -188,7 +188,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     deepDive: {
       overview: "Mark wanted serious homeowners ready to remodel their kitchens. ShownLeads filled his calendar with 32 confirmed sit-downs in 30 days.",
       theChallenge: [
-        "Spent evenings calling bad online leads who never answered.",
+        "Spent evenings calling unscreened online inquiries who never answered.",
         "Drove long distances for free quotes to people who could not afford the work.",
         "Paid other marketing agencies big fees with zero guaranteed meetings."
       ],
@@ -232,7 +232,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
       ticketValue: "$198,000"
     },
     beforeStatus: [
-      "Bought shared leads where 5 roofers fought for the exact same homeowner",
+      "Used shared directories where 5 roofers fought for the exact same homeowner",
       "Spent time chasing small $300 shingle patches that barely paid for gas"
     ],
     afterStatus: [
@@ -243,14 +243,14 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     deepDive: {
       overview: "David wanted big metal roof replacement jobs instead of small patch repairs. In 4 weeks, he locked in 9 major roof replacements.",
       theChallenge: [
-        "Old lead sites sold the same homeowner number to 5 different roofers.",
+        "Shared directories sent the same homeowner number to 5 different roofers.",
         "Estimators drove for miles just to quote cheap gutter fixes.",
         "Installation crew had empty days on the schedule."
       ],
       theMechanism: [
         "Filtered specifically for houses with roofs older than 15 years.",
         "Survey asked if both decision-makers would be present at the home.",
-        "Sent text reminders 24 hours and 2 hours before the appointment."
+        "Confirmed appointment timing 24 hours and 2 hours before the visit."
       ],
       theOutcome: [
         "David completed 26 confirmed homeowner meetings.",
@@ -415,7 +415,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
       theMechanism: [
         "Both husband and wife were confirmed to be present together before the visit.",
         "Project budget was vetted before our phone team scheduled the appointment.",
-        "Homeowner received friendly SMS reminders so they were ready for the estimator."
+        "Confirmed appointment scheduling by phone so everyone was ready for the estimator."
       ],
       theOutcome: [
         "Zero chasing and zero awkward price negotiations.",
@@ -524,7 +524,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
       ],
       theMechanism: [
         "Grouped all 3 appointments inside the same neighborhood on the same day.",
-        "Automated SMS alerts reminded homeowners in the morning and 30 minutes before.",
+        "Phone confirmations verified attendance in the morning and prior to arrival.",
         "Estimator only had to drive 10 minutes between visits."
       ],
       theOutcome: [
@@ -546,7 +546,7 @@ export const FAQ_DATA: FAQItem[] = [
   {
     id: "faq-exclusivity",
     question: "“Why do you strictly partner with only one business per niche per city?”",
-    answer: "Competing against our own clients is unethical. Once you lock in your city territory, all competitors in your trade are locked out. We never sell shared leads."
+    answer: "Competing against our own clients is unethical. Once you lock in your city territory, all competitors in your trade are locked out and every booked estimate appointment is exclusive to you."
   },
   {
     id: "faq-territory-taken",
@@ -556,12 +556,12 @@ export const FAQ_DATA: FAQItem[] = [
   {
     id: "faq-1",
     question: "“Will we get low-intent tire-kickers wanting cheap quotes?”",
-    answer: "No. We target $90k+ household income zip codes and require homeowners to complete a 5-question qualification survey before an appointment can be booked."
+    answer: "No. We target $90k+ household income zip codes and require homeowners to complete a 5-question survey before an appointment can be booked."
   },
   {
     id: "faq-2",
     question: "“What prevents homeowners from no-showing or cancelling?”",
-    answer: "Our US-trained call center confirms every appointment within 180 seconds, followed by automated day-before and morning-of SMS reminders. We achieve a 94.6% sit-down rate."
+    answer: "Our US-trained call center confirms every appointment by phone within 180 seconds. We achieve a 94.6% sit-down rate."
   },
   {
     id: "faq-3",
@@ -570,18 +570,18 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     id: "faq-4",
-    question: "“Does my crew have to chase and call leads?”",
-    answer: "Zero chasing. Our industry-trained call center handles lead intake, screening, and calendar scheduling. Your estimator simply shows up to the sit-down and quotes."
+    question: "“Does my crew have to chase and call inquiries?”",
+    answer: "Zero chasing. Our industry-trained call center handles appointment intake, confirmation, and calendar scheduling. Your estimator simply shows up to the sit-down and quotes."
   },
   {
     id: "faq-5",
     question: "“How do you guarantee I won't waste money?”",
-    answer: "You only pay per estimate when a qualified homeowner actually shows up for the estimate. If they cancel or no-show, you pay $0."
+    answer: "You only pay per estimate when a homeowner actually shows up for the booked estimate appointment. If they cancel or no-show, you pay $0."
   },
   {
     id: "faq-6",
-    question: "“What happens to leads who don't book immediately?”",
-    answer: "Every unbooked inquiry enters an automated 60-day multi-channel nurture sequence (SMS and retargeting ads) to convert delayed projects."
+    question: "“What happens to inquiries that don't book immediately?”",
+    answer: "Every unbooked inquiry enters an automated 60-day multi-channel follow-up sequence (email and retargeting ads) to convert delayed projects."
   },
   {
     id: "faq-7",
@@ -599,8 +599,8 @@ export const PLATFORMS_MARQUEE = [
   { name: "Meta Ads", detail: "High-Intent Video" },
   { name: "Reels & TikTok", detail: "Bespoke Content" },
   { name: "AI Search Signals", detail: "Active Buyer Cues" },
-  { name: "Call Setters", detail: "Speed to Lead" },
+  { name: "Call Setters", detail: "180s Response" },
   { name: "Target Metros", detail: "US • UK • Ireland" },
-  { name: "60-Day Nurture", detail: "SMS & Retargeting" }
+  { name: "60-Day Nurture", detail: "Email & Retargeting" }
 ];
 

@@ -104,7 +104,7 @@ export const QUIZ_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedQuizC
         type: 'hard',
         options: [
           { id: 'yes_fund', label: 'Yes, 100%', sublabel: 'Ready to deploy direct ad spend under our client-owned account' },
-          { id: 'no_fund', label: 'Not right now', sublabel: 'Seeking organic leads only', isSoftDisqualifier: true }
+          { id: 'no_fund', label: 'Not right now', sublabel: 'Seeking organic inquiries only', isSoftDisqualifier: true }
         ]
       }
     ],

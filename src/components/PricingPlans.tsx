@@ -72,7 +72,7 @@ export const PricingPlans: React.FC<PricingPlansProps> = ({ onOpenQuiz }) => {
                   'Real homeowners only',
                   'Ready for attic insulation work',
                   'Booked straight to your calendar',
-                  'Appointment reminders sent',
+                  'Calendar confirmations sent',
                   "Pay $0 if they don't show up",
                   'No long-term contract',
                 ].map((pt, i) => (

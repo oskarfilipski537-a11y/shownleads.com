@@ -16,7 +16,7 @@ export const TrustStatement: React.FC = () => {
 
         {/* Statement Headline */}
         <blockquote className="font-display text-2xl sm:text-4xl md:text-5xl text-[#fffdf9] leading-[1.18] tracking-[-0.015em] mb-8 font-normal">
-          &ldquo;We built ShownLeads for 5–12 person contractor and service crews — operators too busy on-site doing great work to film videos or chase <span className="neon-silver-text">cold leads.</span>&rdquo;
+          &ldquo;We built ShownLeads for 5–12 person contractor and service crews — operators too busy on-site doing great work to film videos or chase <span className="neon-silver-text">cold inquiries.</span>&rdquo;
         </blockquote>
 
         {/* Attribution (Fog Blue #6f879c, uppercase Neue Montreal) */}

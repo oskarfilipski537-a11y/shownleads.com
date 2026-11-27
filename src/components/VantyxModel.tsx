@@ -156,12 +156,12 @@ export const ShownLeadsModel: React.FC<ShownLeadsModelProps> = ({ onOpenQuiz }) 
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[5px] border border-[#403f3f] text-[#fffdf9] text-xs font-display">
-                  $55 Lead · $97 Appt
+                  $97 Appt · Pay Per Show
                 </span>
               </div>
 
               <h3 className="font-display text-2xl text-[#fffdf9] font-normal mb-3">
-                Hybrid Pay-Per-Lead Ads
+                Booked Estimate Appointment Ads
               </h3>
               <p className="text-sm sm:text-base text-[#fffdf9]/80 font-normal leading-relaxed mb-8">
                 Direct Meta ads driving traffic through a multi-stage quiz vetting +$2k project budgets. Trained setters call in seconds to book verified estimates.
@@ -202,7 +202,7 @@ export const ShownLeadsModel: React.FC<ShownLeadsModelProps> = ({ onOpenQuiz }) 
               Personal Dashboard
             </h4>
             <p className="text-sm sm:text-base text-[#fffdf9]/80 leading-relaxed">
-              Track active lead volumes, survey responses, cost-per-lead, and shown appointments 24/7.
+              Track active inquiries, survey responses, appointment volume, and shown appointments 24/7.
             </p>
           </div>
 
@@ -214,7 +214,7 @@ export const ShownLeadsModel: React.FC<ShownLeadsModelProps> = ({ onOpenQuiz }) 
               Dedicated Setters
             </h4>
             <p className="text-sm sm:text-base text-[#fffdf9]/80 leading-relaxed">
-              Our setters call leads within seconds to verify project scope and budget before booking.
+              Our setters call inquiries within seconds to verify project scope and budget before booking.
             </p>
           </div>
         </div>

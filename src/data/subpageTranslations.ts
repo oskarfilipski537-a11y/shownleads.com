@@ -121,7 +121,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       },
       aboutHeading: 'Why We Built ShownLeads',
       aboutP1: 'For years, trade contractors have been burnt by traditional agencies demanding thousands of dollars in upfront retainers while delivering cold spreadsheets and unqualified clicks. When homeowners don’t pick up or no-show, the agency keeps your cash and you take all the loss.',
-      aboutP2: 'ShownLeads flipped the equation. We invest our own capital, run intent ads, qualify homeowners with US-trained setters, and put confirmed appointments directly into your estimator’s calendar. If they cancel or ghost, you owe $0.',
+      aboutP2: 'ShownLeads flipped the equation. We invest our own capital, run intent ads, confirm appointments with US-trained setters, and put confirmed appointments directly into your estimator’s calendar. If they cancel or ghost, you owe $0.',
       principlesHeading: 'Our Core Operating Principles',
       principles: [
         {
@@ -132,7 +132,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '02',
           title: 'Strict Territory Sovereignty',
-          desc: '1 trade contractor per niche per city. We never sell your leads to local competitors.'
+          desc: '1 trade contractor per niche per city. Booked estimate appointments are never shared with local competitors.'
         },
         {
           num: '03',
@@ -142,10 +142,10 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       ]
     },
     leadGen: {
-      tag: 'INTENT-PIXELLED LEAD ENGINE',
-      title: 'High-Ticket Homeowner Generation',
+      tag: 'APPOINTMENT-SETTING ENGINE',
+      title: 'Booked Estimate Appointments',
       subtitle: 'Targeting $90k+ household income homeowners actively researching high-ticket renovations in your driving radius.',
-      criteriaHeading: 'Our 4-Stage Lead Qualification',
+      criteriaHeading: 'Our 4-Stage Appointment Screening',
       criteria: [
         {
           title: '1. Verified Homeowner Status',
@@ -159,12 +159,12 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           title: '3. Immediate Decision-Maker Timeline',
-          desc: 'We screen out casual window shoppers browsing for 2 years out. Every lead is ready for an estimate within 14–45 days.',
+          desc: 'We screen out casual window shoppers browsing for 2 years out. Every inquiry is ready for an estimate within 14–45 days.',
           tag: 'Active Timeline'
         },
         {
           title: '4. Direct Route Sync',
-          desc: 'Pre-screened appointments drop straight into your estimator’s route slots with day-before SMS confirmation.',
+          desc: 'Pre-screened appointments drop straight into your estimator’s route slots with day-before confirmation.',
           tag: 'Calendar Locked'
         }
       ],
@@ -178,10 +178,10 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       tag: 'HUMAN SETTER TELEPHONY',
       title: 'Confirmed In-Home Estimates',
       subtitle: 'Our trained setters dial within 180 seconds to screen scope, verify single-family homeownership, and book your route.',
-      stat1Label: 'Speed-to-Lead',
-      stat1Desc: 'We call every lead in under 180 seconds while their intent is peak.',
+      stat1Label: 'Response Speed',
+      stat1Desc: 'We call every inquiry in under 180 seconds while their intent is peak.',
       stat2Label: 'Verified Show Rate',
-      stat2Desc: 'Automated 2-way SMS and morning-of route confirmations.',
+      stat2Desc: 'Phone confirmations and morning-of route confirmations.',
       stat3Label: 'No-Show Fee',
       stat3Desc: 'If the customer cancels or is not home, your fee is exactly $0.',
       workflowHeading: 'How We Ensure 94.6% Show-Up Rates',
@@ -198,8 +198,8 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           step: '03',
-          title: 'Day-Before & Morning-Of SMS',
-          desc: 'Automated text sequences confirm that both decision-makers will be present at the home.'
+          title: 'Day-Before & Morning-Of Confirmation',
+          desc: 'Phone confirmation checks confirm that both decision-makers will be present at the home.'
         },
         {
           step: '04',
@@ -240,7 +240,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
           title: 'Dedicated Setter Telephony Floor',
           desc: 'Trained phone setters who dial every inbound homeowner within 180 seconds to verify budget and scope.',
           points: [
-            '< 180s speed-to-lead protocol',
+            '< 180s response protocol',
             'Single-family homeownership vetting',
             'Direct booking into your calendar route'
           ]
@@ -248,9 +248,9 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '03',
           title: 'Show-Up Assurance & Automated Re-engagement',
-          desc: 'SMS and email workflows that guarantee 94.6% show-up rates and nurture delayed projects for 60 days.',
+          desc: 'Phone and email workflows that support 94.6% show-up rates and nurture delayed projects for 60 days.',
           points: [
-            'Automated 2-way SMS appointment confirmations',
+            'Phone appointment confirmations',
             'Zero cost on client cancellations ($0 fee)',
             '60-day delayed project retargeting'
           ]
@@ -314,7 +314,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       },
       aboutHeading: 'Varför vi startade ShownLeads',
       aboutP1: 'Under åratal har duktiga entreprenörer blivit brända av traditionella marknadsföringsbyråer som kräver tiotusentals kronor i fasta månadsarvoden för kalla telefonlistor och klick som aldrig leder till jobb. När kunden inte svarar eller uteblir behåller byrån pengarna och du bär hela förlusten.',
-      aboutP2: 'ShownLeads förändrade spelreglerna. Vi investerar vårt eget kapital, skapar lokala annonser, kvalificerar villaägare med professionella mötesbokare och lägger bekräftade offertmöten direkt i er kalender. Uteblir kunden betalar ni 0 kr.',
+      aboutP2: 'ShownLeads förändrade spelreglerna. Vi investerar vårt eget kapital, skapar lokala annonser och lägger bekräftade offertmöten direkt i er kalender. Uteblir kunden betalar ni 0 kr.',
       principlesHeading: 'Våra Grundprinciper',
       principles: [
         {
@@ -325,7 +325,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '02',
           title: 'Strikt revirskydd',
-          desc: '1 partner per nisch i varje stad. Vi säljer aldrig era leads vidare till lokala konkurrenter.'
+          desc: '1 partner per nisch i varje stad. Era bokade offertmöten delas aldrig med lokala konkurrenter.'
         },
         {
           num: '03',
@@ -335,10 +335,10 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       ]
     },
     leadGen: {
-      tag: 'PRECISIONSRIKTAD LEADSMOTOR',
-      title: 'Generering av köpstarka villaägare',
+      tag: 'PRECISIONSRIKTAD MÖTESBOKNING',
+      title: 'Bokade Offertmöten',
       subtitle: 'Riktar in sig mot villaägare med god ekonomi som aktivt söker renoverings- och hantverkstjänster i ert upptagningsområde.',
-      criteriaHeading: 'Vår 4-stegs kvalificering',
+      criteriaHeading: 'Vår 4-stegs granskning',
       criteria: [
         {
           title: '1. Bekräftat fastighetsägande',
@@ -352,12 +352,12 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           title: '3. Omedelbar tidsplan',
-          desc: 'Vi rensar bort fönstertittare som planerar 2 år framåt. Varje lead är redo för offert inom 14–45 dagar.',
+          desc: 'Vi rensar bort fönstertittare som planerar 2 år framåt. Varje förfrågan är redo för offert inom 14–45 dagar.',
           tag: 'Aktiv Tidsplan'
         },
         {
           title: '4. Direkt kalendersynkning',
-          desc: 'Kvalificerade offertmöten schemaläggs direkt i er rutt med SMS-bekräftelse dagen innan.',
+          desc: 'Bekräftade offertmöten schemaläggs direkt i er rutt med bekräftelse dagen innan.',
           tag: 'Bokat i Kalendern'
         }
       ],
@@ -368,13 +368,13 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       estProfit: 'Beräknad nettovinst efter material & lön'
     },
     appointments: {
-      tag: 'MÄNSKLIG TELEFONKVALIFICERING',
+      tag: 'MÄNSKLIG TELEFONBEKRÄFTELSE',
       title: 'Bekräftade Offertbesök',
       subtitle: 'Våra utbildade mötesbokare ringer inom 180 sekunder för att granska omfattning och boka in besöket direkt i er rutt.',
       stat1Label: 'Responstid',
       stat1Desc: 'Vi ringer varje förfrågan inom 180 sekunder medan intresset är som störst.',
       stat2Label: 'Verifierad Närvaro',
-      stat2Desc: 'Automatiserade SMS-bekräftelser och ruttkontroller samma morgon.',
+      stat2Desc: 'Telefonbekräftelser och ruttkontroller samma morgon.',
       stat3Label: 'Avgift vid Uteblivet Möte',
       stat3Desc: 'Om kunden avbokar eller inte är på plats betalar ni exakt 0 kr.',
       workflowHeading: 'Hur vi uppnår 94,6% genomförandegrad',
@@ -391,8 +391,8 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           step: '03',
-          title: 'SMS-påminnelse dagen innan och samma morgon',
-          desc: 'Automatiska SMS säkerställer att beslutsfattare finns på plats i bostaden.'
+          title: 'Bekräftelse dagen innan och samma morgon',
+          desc: 'Telefonbekräftelser säkerställer att beslutsfattare finns på plats i bostaden.'
         },
         {
           step: '04',
@@ -441,9 +441,9 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '03',
           title: 'Närvarogaranti & 60-dagars återaktivering',
-          desc: 'SMS- och e-postflöden som säkrar 94,6% närvaro och väcker liv i projekt som skjutits upp.',
+          desc: 'Telefon- och e-postflöden som säkrar 94,6% närvaro och väcker liv i projekt som skjutits upp.',
           points: [
-            'Automatiserade 2-vägs SMS-påminnelser',
+            'Telefonbekräftelser inför besöket',
             '0 kr avgift vid uteblivet möte',
             '60-dagars uppföljning av fördröjda projekt'
           ]
@@ -507,7 +507,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       },
       aboutHeading: 'Por qué nació ShownLeads',
       aboutP1: 'Durante años, las empresas de reformas han sufrido a agencias tradicionales que cobran miles de euros mensuales por adelantado entregando contactos fríos que no contestan. Cuando el cliente no acude a la cita, la agencia se queda tu dinero y tú asumes toda la pérdida.',
-      aboutP2: 'ShownLeads cambió las reglas. Invertimos nuestro propio capital, lanzamos anuncios de alta intención, cualificamos a los propietarios con llamadas de confirmación y agendamos visitas confirmadas directamente en tu calendario. Si cancelan, pagas 0€.',
+      aboutP2: 'ShownLeads cambió las reglas. Invertimos nuestro propio capital, lanzamos anuncios de alta intención y agendamos citas de presupuesto confirmadas directamente en tu calendario. Si cancelan, pagas 0€.',
       principlesHeading: 'Nuestros Principios Fundamentales',
       principles: [
         {
@@ -528,10 +528,10 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       ]
     },
     leadGen: {
-      tag: 'MOTOR DE CAPTACIÓN POR PÍXEL',
-      title: 'Generación de Propietarios Cualificados',
+      tag: 'MOTOR DE CONCERTACIÓN DE CITAS',
+      title: 'Citas de Presupuesto Agendadas',
       subtitle: 'Dirigido a propietarios con ingresos superiores a 90.000€ que buscan activamente reformas de alto valor en tu radio de servicio.',
-      criteriaHeading: 'Nuestra Cualificación en 4 Etapas',
+      criteriaHeading: 'Nuestra Verificación en 4 Etapas',
       criteria: [
         {
           title: '1. Verificación de Propietario',
@@ -550,7 +550,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           title: '4. Sincronización en Ruta',
-          desc: 'Las citas confirmadas caen en la ruta de tu tasador con recordatorios SMS el día antes.',
+          desc: 'Las citas confirmadas caen en la ruta de tu tasador con confirmación el día antes.',
           tag: 'Ruta Asegurada'
         }
       ],
@@ -561,13 +561,13 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       estProfit: 'Beneficio Neto Estimado'
     },
     appointments: {
-      tag: 'CENTRO TELEFÓNICO DE CUALIFICACIÓN',
+      tag: 'CENTRO TELEFÓNICO DE CONFIRMACIÓN',
       title: 'Visitas y Presupuestos Confirmados',
       subtitle: 'Llamamos en menos de 180 segundos para confirmar que son propietarios y agendar la visita en tu ruta.',
       stat1Label: 'Velocidad de Contacto',
       stat1Desc: 'Llamamos en menos de 180 segundos mientras el interés está en su punto máximo.',
       stat2Label: 'Tasa de Asistencia',
-      stat2Desc: 'Confirmaciones automatizadas por SMS y verificación el mismo día.',
+      stat2Desc: 'Confirmaciones telefónicas y verificación el mismo día.',
       stat3Label: 'Coste en Cancelación',
       stat3Desc: 'Si el cliente cancela o no está en casa, tu coste es exactamente 0€.',
       workflowHeading: 'Cómo garantizamos un 94,6% de asistencia',
@@ -584,7 +584,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           step: '03',
-          title: 'SMS recordatorio el día antes y la mañana de la cita',
+          title: 'Confirmación el día antes y la mañana de la cita',
           desc: 'Aseguramos que los titulares estén presentes en la vivienda.'
         },
         {
@@ -623,7 +623,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           num: '02',
-          title: 'Centro Telefónico de Cualificación',
+          title: 'Centro Telefónico de Confirmación',
           desc: 'Operadores que llaman a cada cliente en menos de 180 segundos para verificar presupuesto y alcance.',
           points: [
             '< 180s velocidad de contacto',
@@ -634,9 +634,9 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '03',
           title: 'Garantía de Asistencia y Reactivación a 60 Días',
-          desc: 'Secuencias de SMS y email que aseguran el 94,6% de citas y reactivan proyectos aplazados.',
+          desc: 'Secuencias telefónicas y de email que aseguran el 94,6% de citas y reactivan proyectos aplazados.',
           points: [
-            'Confirmaciones SMS bidireccionales automáticas',
+            'Confirmaciones telefónicas de cita',
             '0€ de coste en cancelaciones',
             'Reactivación a 60 días para proyectos futuros'
           ]
@@ -700,7 +700,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       },
       aboutHeading: 'Warum wir ShownLeads gegründet haben',
       aboutP1: 'Über viele Jahre hinweg wurden Handwerks- und Montagebetriebe von klassischen Agenturen enttäuscht, die tausende Euro Vorauszahlung verlangten und kalte Telefonlisten lieferten. Wenn der Eigentümer nicht erreichbar ist oder absagt, behält die Agentur das Geld und Sie tragen den vollen Verlust.',
-      aboutP2: 'ShownLeads hat das Prinzip umgekehrt. Wir investieren eigenes Werbebudget, qualifizieren Interessenten telefonisch und tragen bestätigte Termine direkt in Ihre Tourenplanung ein. Sagt der Kunde ab, zahlen Sie 0€.',
+      aboutP2: 'ShownLeads hat das Prinzip umgekehrt. Wir investieren eigenes Werbebudget und tragen bestätigte Kostenvoranschlagstermine direkt in Ihre Tourenplanung ein. Sagt der Kunde ab, zahlen Sie 0€.',
       principlesHeading: 'Unsere Grundsätze',
       principles: [
         {
@@ -711,7 +711,7 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '02',
           title: 'Strikte Gebietshoheit',
-          desc: '1 Partner pro Gewerk in jeder Stadt. Wir verkaufen Ihre Anfragen niemals an die lokale Konkurrenz.'
+          desc: '1 Partner pro Gewerk in jeder Stadt. Gebuchte Kostenvoranschlagstermine werden niemals an die lokale Konkurrenz weitergegeben.'
         },
         {
           num: '03',
@@ -721,10 +721,10 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       ]
     },
     leadGen: {
-      tag: 'ABSIHTSGESTEUERTE ANFRAGEMASCHINE',
-      title: 'Gewinnung kaufkräftiger Hauseigentümer',
+      tag: 'TERMINVEREINBARUNGS-SYSTEM',
+      title: 'Gebuchte Kostenvoranschlagstermine',
       subtitle: 'Gezielte Ansprache von Eigentümern mit hohem Haushaltseinkommen, die aktiv nach Sanierungen im Umkreis suchen.',
-      criteriaHeading: 'Unsere 4-Stufen-Qualifizierung',
+      criteriaHeading: 'Unsere 4-Stufen-Prüfung',
       criteria: [
         {
           title: '1. Verifizierter Eigentümerstatus',
@@ -754,13 +754,13 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
       estProfit: 'Geschätzter Reingewinn'
     },
     appointments: {
-      tag: 'TELEFONISCHE TERMINQUALIFIZIERUNG',
+      tag: 'TELEFONISCHE TERMINBESTÄTIGUNG',
       title: 'Bestätigte Vor-Ort-Besichtigungstermine',
       subtitle: 'Unser geschultes Team ruft innerhalb von 180 Sekunden an, um Eigentum und Budget abzusichern und Ihre Route zu planen.',
       stat1Label: 'Reaktionszeit',
       stat1Desc: 'Wir rufen jeden Interessenten in unter 180 Sekunden an, solange das Kaufinteresse am höchsten ist.',
       stat2Label: 'Verifizierte Termintreue',
-      stat2Desc: 'Automatisierte SMS-Erinnerungen und Routenabstimmung am Morgen des Termins.',
+      stat2Desc: 'Telefonische Bestätigungen und Routenabstimmung am Morgen des Termins.',
       stat3Label: 'Gebühr bei Nichterscheinen',
       stat3Desc: 'Sagt der Kunde ab oder ist nicht zuhause, beträgt Ihre Gebühr genau 0€.',
       workflowHeading: 'Wie wir 94,6% Termintreue erreichen',
@@ -777,8 +777,8 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         },
         {
           step: '03',
-          title: 'SMS-Erinnerung am Vortag und Morgen',
-          desc: 'Automatische SMS stellen sicher, dass die Entscheidungsträger vor Ort sind.'
+          title: 'Bestätigung am Vortag und Morgen',
+          desc: 'Telefonische Bestätigungen stellen sicher, dass die Entscheidungsträger vor Ort sind.'
         },
         {
           step: '04',
@@ -827,9 +827,9 @@ export const SUBPAGE_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', SubpageCont
         {
           num: '03',
           title: 'Termingarantie & 60-Tage-Nachfass',
-          desc: 'Automatisierte SMS- und E-Mail-Workflows für 94,6% Termintreue und Nachfassen bei späteren Bauvorhaben.',
+          desc: 'Telefon- und E-Mail-Workflows für 94,6% Termintreue und Nachfassen bei späteren Bauvorhaben.',
           points: [
-            'Automatisierte SMS-Terminbestätigung',
+            'Telefonische Terminbestätigung',
             '0€ Kosten bei Absagen durch Kunden',
             '60 Tage Begleitung für spätere Projekte'
           ]

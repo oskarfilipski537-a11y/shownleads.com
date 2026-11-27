@@ -135,8 +135,8 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
       },
       {
         num: '08',
-        title: 'Remind',
-        desc: 'Appointment confirmations and reminders beforehand.'
+        title: 'Confirm',
+        desc: 'Calendar confirmations beforehand.'
       }
     ],
     mapTargeted: 'Targeted ($90k+ Income)',
@@ -145,7 +145,7 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
     surveyQuestion: 'Are you the verified homeowner?',
     surveyAnswerOptions: ['Yes, Sole Owner', 'Yes, Joint Owner', 'Renting / Tenant'],
     calendarSlot: 'Route Slot Confirmed',
-    smsNotification: 'Reminder sent: Estimator arriving at 2:00 PM.',
+    smsNotification: 'Calendar confirmed: Estimator arriving at 2:00 PM.',
     mobile: {
       target: {
         header: 'Target area',
@@ -199,9 +199,9 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
         booked: 'Booked'
       },
       remind: {
-        title: 'Messages',
-        dispatchBadge: 'Automated Dispatch',
-        messageText: 'Hi Sarah, your estimate is tomorrow at 10:00 with Dave. Reply 1 to confirm, 2 to reschedule.',
+        title: 'Schedule',
+        dispatchBadge: 'Phone Confirmation',
+        messageText: 'Confirmed by phone: Estimate tomorrow at 10:00 AM with Dave.',
         confirmed: 'Confirmed'
       },
       geo: {
@@ -265,8 +265,8 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
       },
       {
         num: '08',
-        title: 'Påminnelse',
-        desc: 'SMS-påminnelser och bekräftelser före besöket.'
+        title: 'Bekräftelse',
+        desc: 'Kalenderbekräftelser före besöket.'
       }
     ],
     mapTargeted: 'Målgrupp (Hög inkomst & köpkraft)',
@@ -275,7 +275,7 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
     surveyQuestion: 'Äger du fastigheten/villan?',
     surveyAnswerOptions: ['Ja, ensam ägare', 'Ja, delägare', 'Hyr bostaden'],
     calendarSlot: 'Rutttid bekräftad i kalender',
-    smsNotification: 'Påminnelse skickad: Kalkylator anländer kl. 14:00.',
+    smsNotification: 'Kalender bekräftad: Kalkylator anländer kl. 14:00.',
     mobile: {
       target: {
         header: 'Målområde',
@@ -329,9 +329,9 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
         booked: 'Bokat'
       },
       remind: {
-        title: 'Meddelanden',
-        dispatchBadge: 'Automatisk avisering',
-        messageText: 'Hej Sara, ditt offertbesök är imorgon kl 10:00 med David. Svara 1 för att bekräfta, 2 för att boka om.',
+        title: 'Kalender',
+        dispatchBadge: 'Telefonbekräftelse',
+        messageText: 'Bekräftat via telefon: Offertbesök imorgon kl 10:00 med David.',
         confirmed: 'Bekräftad'
       },
       geo: {
@@ -395,8 +395,8 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
       },
       {
         num: '08',
-        title: 'Recordatorio',
-        desc: 'Confirmaciones y recordatorios por SMS antes de la cita.'
+        title: 'Confirmación',
+        desc: 'Confirmaciones de calendario antes de la cita.'
       }
     ],
     mapTargeted: 'Segmentado (Ingresos > 90k€)',
@@ -405,7 +405,7 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
     surveyQuestion: '¿Eres el propietario de la vivienda?',
     surveyAnswerOptions: ['Sí, único propietario', 'Sí, copropietario', 'Alquiler / Inquilino'],
     calendarSlot: 'Hueco de ruta confirmado',
-    smsNotification: 'Recordatorio enviado: El tasador llega a las 14:00.',
+    smsNotification: 'Calendario confirmado: El tasador llega a las 14:00.',
     mobile: {
       target: {
         header: 'Área objetivo',
@@ -459,9 +459,9 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
         booked: 'Reservado'
       },
       remind: {
-        title: 'Mensajes',
-        dispatchBadge: 'Envío automatizado',
-        messageText: 'Hola Sara, tu presupuesto es mañana a las 10:00 con David. Responde 1 para confirmar o 2 para cambiar fecha.',
+        title: 'Calendario',
+        dispatchBadge: 'Confirmación Telefónica',
+        messageText: 'Confirmado por teléfono: Presupuesto mañana a las 10:00 con David.',
         confirmed: 'Confirmado'
       },
       geo: {
@@ -525,8 +525,8 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
       },
       {
         num: '08',
-        title: 'Erinnerung',
-        desc: 'Bestätigungen und SMS-Erinnerungen vor dem Termin.'
+        title: 'Bestätigung',
+        desc: 'Kalenderbestätigungen vor dem Termin.'
       }
     ],
     mapTargeted: 'Zielgebiet (Einkommen ab 90k€)',
@@ -535,7 +535,7 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
     surveyQuestion: 'Sind Sie eingetragener Eigentümer?',
     surveyAnswerOptions: ['Ja, Alleineigentümer', 'Ja, Miteigentümer', 'Mietobjekt / Mieter'],
     calendarSlot: 'Routenfenster bestätigt',
-    smsNotification: 'Erinnerung gesendet: Bauleiter trifft um 14:00 Uhr ein.',
+    smsNotification: 'Kalender bestätigt: Bauleiter trifft um 14:00 Uhr ein.',
     mobile: {
       target: {
         header: 'Zielgebiet',
@@ -589,9 +589,9 @@ export const PPR_TRANSLATIONS: Record<'en' | 'sv' | 'es' | 'de', LocalizedPprCon
         booked: 'Gebucht'
       },
       remind: {
-        title: 'Nachrichten',
-        dispatchBadge: 'Automatisierter Versand',
-        messageText: 'Hallo Sarah, Ihr Vor-Ort-Termin ist morgen um 10:00 Uhr mit Dave. Antworten Sie mit 1 zum Bestätigen, 2 zum Verschieben.',
+        title: 'Kalender',
+        dispatchBadge: 'Telefonische Bestätigung',
+        messageText: 'Telefonisch bestätigt: Vor-Ort-Termin morgen um 10:00 Uhr mit Dave.',
         confirmed: 'Bestätigt'
       },
       geo: {

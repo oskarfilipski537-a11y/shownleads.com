@@ -95,7 +95,7 @@ export const AcquisitionFunnelsInfographic: React.FC<AcquisitionFunnelsInfograph
       step: '04',
       title: 'Booked Estimate',
       badge: 'Calendar Route Lock',
-      desc: 'Appointment locked on the spot into your crew’s live schedule with automated SMS confirmation.',
+      desc: 'Appointment locked on the spot into your crew’s live schedule with calendar confirmation.',
       icon: CalendarCheck,
       tag: 'Route-Optimized'
     },

@@ -406,7 +406,7 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({
               </div>
               <h3 className="font-sans text-sm font-semibold text-[#fffdf9]">Recorded Setter Speed</h3>
               <p className="font-sans text-xs text-gray-400 leading-relaxed">
-                Every lead contacted within 180 seconds with time-stamped telephony logs to maintain peak intent.
+                Every inquiry contacted within 180 seconds with time-stamped telephony logs to maintain peak intent.
               </p>
             </div>
 
@@ -426,7 +426,7 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({
               </div>
               <h3 className="font-sans text-sm font-semibold text-[#fffdf9]">Pay-Per-Result Model</h3>
               <p className="font-sans text-xs text-gray-400 leading-relaxed">
-                You pay exclusively per qualified lead, shown appointment, or closed deal. Never a monthly retainer.
+                You pay exclusively per shown booked estimate appointment. Never a monthly retainer.
               </p>
             </div>
           </div>
@@ -461,7 +461,7 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#181a1f] border border-white/10 text-[#fffdf9] font-sans font-medium text-xs sm:text-sm uppercase tracking-[0.08em] hover:bg-[#202329] hover:border-white/30 transition-all cursor-pointer"
               >
                 <PhoneCall className="w-4 h-4 text-blue-400" />
-                <span>Talk to a Lead Specialist</span>
+                <span>Talk to an Appointment Specialist</span>
               </button>
             )}
           </div>
