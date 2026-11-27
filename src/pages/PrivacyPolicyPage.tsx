@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, Shield, Lock, MessageSquare, Mail, Phone, MapPin, CheckCircle2, AlertCircle } from 'lucide-react';
+import { ArrowLeft, Shield, Lock, MessageSquare, Mail, Phone, MapPin, CheckCircle2 } from 'lucide-react';
 import { AppPage } from '../types';
 
 interface PrivacyPolicyPageProps {
@@ -187,32 +187,21 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({
             </div>
           </section>
 
-          {/* Section 4: Text messaging (SMS) - Critical Compliance Block */}
-          <section className="space-y-4">
+          {/* Section 4: SMS / Text Messaging - Critical Compliance Block */}
+          <section id="sms-text-messaging" className="space-y-4 scroll-mt-28">
             <div className="flex items-center gap-2.5 text-white">
               <div className="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
                 <MessageSquare className="w-4 h-4" />
               </div>
               <h2 className="font-heading uppercase text-xl sm:text-2xl text-white tracking-wide">
-                Text messaging (SMS)
+                SMS / Text Messaging
               </h2>
             </div>
 
             <div className="p-6 rounded-[22px] bg-gradient-to-b from-[#0e1220] to-[#0a0d17] border border-blue-500/30 space-y-4 shadow-xl">
               <p className="leading-relaxed">
-                Texts are sent by ShownLeads only to business owners who ticked the consent box when booking a strategy call. Messages are limited to the booking confirmation and reminders about that call. We do not send marketing or promotional texts, and we do not send text messages on behalf of other businesses or to consumers.
+                ShownLeads sends text messages only to business owners who have booked a strategy call with us and have opted in by ticking an unchecked SMS consent box on our website. Messages are limited to appointment confirmations and reminders for that booking. We do not send marketing or promotional texts. We do not sell, rent, or share mobile phone numbers or SMS opt-in data and consent with any third parties or affiliates for marketing or promotional purposes. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Message frequency is up to 5 messages per booking. Message and data rates may apply. Reply STOP to opt out at any time or HELP for help. Consent is not a condition of purchase.
               </p>
-
-              <p className="leading-relaxed">
-                If you tick the consent box on our booking form, we send text messages about the strategy call you booked, such as confirmations and reminders. Message frequency varies and is up to 5 messages per booking. Message and data rates may apply. Reply <span className="px-2 py-0.5 rounded bg-white/10 font-mono text-white text-xs font-semibold">STOP</span> at any time to opt out, or <span className="px-2 py-0.5 rounded bg-white/10 font-mono text-white text-xs font-semibold">HELP</span> for help. Consent to receive texts is not a condition of any purchase.
-              </p>
-
-              <div className="p-4 rounded-xl bg-[#080911] border border-blue-500/20 flex items-start gap-3 text-xs leading-relaxed text-blue-100">
-                <AlertCircle className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
-                <p>
-                  <strong className="text-white">Strict Privacy Guarantee:</strong> No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. We use your mobile number only to send the messages described above.
-                </p>
-              </div>
             </div>
           </section>
 

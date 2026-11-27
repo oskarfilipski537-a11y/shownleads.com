@@ -7,14 +7,14 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { ClientLogos } from './components/ClientLogos';
+import { PricingPlans } from './components/PricingPlans';
 import { DeliveringPayPerResults } from './components/DeliveringPayPerResults';
 import { DifferentiationSector } from './components/DifferentiationSector';
 import { HowPayPerResultWorks } from './components/HowPayPerResultWorks';
 import { PayPerResultSector } from './components/PayPerResultSector';
 import { NumbersProof } from './components/NumbersProof';
-import { PricingPlans } from './components/PricingPlans';
-import { ComparisonTable } from './components/ComparisonTable';
 import { Testimonials } from './components/Testimonials';
+import { ComparisonTable } from './components/ComparisonTable';
 import { FAQ } from './components/FAQ';
 import { FinalCTA } from './components/FinalCTA';
 import { CursorGlow } from './components/CursorGlow';
@@ -23,7 +23,7 @@ import { SpecialistModal } from './components/SpecialistModal';
 import { Toast } from './components/Toast';
 import { LanguageProvider } from './context/LanguageContext';
 
-// Dedicated Standalone Pages
+// Subpages
 import { CompanyPage } from './pages/CompanyPage';
 import { LeadGenPage } from './pages/LeadGenPage';
 import { AppointmentsPage } from './pages/AppointmentsPage';
@@ -32,29 +32,41 @@ import { OurServicesPage } from './pages/OurServicesPage';
 import { CaseStudiesPage } from './pages/CaseStudiesPage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsPage } from './pages/TermsPage';
+import { BlogArticlePage } from './pages/BlogArticlePage';
 
 import { AppPage } from './types';
 
+const DEFAULT_TITLE =
+  'ShownLeads | Booked Estimate Appointments for Attic Insulation Contractors';
+const DEFAULT_DESCRIPTION =
+  'ShownLeads books and confirms estimate appointments for attic insulation contractors. You only pay for appointments that show.';
+const BLOG_SLUG = 'blog/how-attic-insulation-contractors-get-more-booked-estimates';
+const BLOG_TITLE =
+  'How Attic Insulation Contractors Can Get More Booked Estimates | ShownLeads';
+const BLOG_DESCRIPTION =
+  'Learn why so many attic insulation estimates go nowhere, and how qualified, price educated homeowners with a deposit paid change your close rate.';
+
 function getInitialPage(): AppPage {
   if (typeof window !== 'undefined') {
-    const path = window.location.pathname.replace(/^\//, '').toLowerCase();
+    const pathname = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
     const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-    const searchParams = new URLSearchParams(window.location.search);
-    const searchPage = (searchParams.get('p') || searchParams.get('page') || '').toLowerCase();
-    const candidate = path || hash || searchPage;
+    const params = new URLSearchParams(window.location.search);
+    const paramPage = (params.get('p') || params.get('page') || '').toLowerCase();
+    const route = pathname || hash || paramPage;
 
-    if (candidate.startsWith('company')) return 'company';
-    if (candidate.startsWith('lead-gen')) {
+    if (route === BLOG_SLUG) return BLOG_SLUG;
+    if (route.startsWith('company')) return 'company';
+    if (route.startsWith('lead-gen')) {
       window.history.replaceState({}, '', '/appointment-setting');
       return 'appointment-setting';
     }
-    if (candidate.startsWith('appointment-setting')) return 'appointment-setting';
-    if (candidate.startsWith('appointments')) return 'appointments';
-    if (candidate.startsWith('our-companies') || candidate.startsWith('companies')) return 'our-companies';
-    if (candidate.startsWith('our-services') || candidate.startsWith('services')) return 'our-services';
-    if (candidate.startsWith('case-studies')) return 'case-studies';
-    if (candidate.includes('privacy')) return 'privacy-policy';
-    if (candidate.includes('terms') || candidate.includes('condition')) return 'terms-and-conditions';
+    if (route.startsWith('appointment-setting')) return 'appointment-setting';
+    if (route.startsWith('appointments')) return 'appointments';
+    if (route.startsWith('our-companies') || route.startsWith('companies')) return 'our-companies';
+    if (route.startsWith('our-services') || route.startsWith('services')) return 'our-services';
+    if (route.startsWith('case-studies')) return 'case-studies';
+    if (route.includes('privacy')) return 'privacy-policy';
+    if (route.includes('terms') || route.includes('condition')) return 'terms-and-conditions';
   }
   return 'home';
 }
@@ -66,12 +78,10 @@ export default function App() {
   const [isToastVisible, setIsToastVisible] = useState(false);
   const [applicantName, setApplicantName] = useState<string | undefined>(undefined);
 
-  // Sync routing with browser back/forward buttons
   useEffect(() => {
     const handleLocationChange = () => {
       setCurrentPage(getInitialPage());
     };
-
     window.addEventListener('popstate', handleLocationChange);
     window.addEventListener('hashchange', handleLocationChange);
     return () => {
@@ -80,34 +90,78 @@ export default function App() {
     };
   }, []);
 
-  // Keep canonical tag synced to current page URL on https://www.shownleads.com
   useEffect(() => {
-    const canonicalUrl =
+    const canonicalHref =
       currentPage === 'home'
         ? 'https://www.shownleads.com/'
         : `https://www.shownleads.com/${currentPage}`;
+
     let canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonicalLink) {
       canonicalLink = document.createElement('link');
       canonicalLink.setAttribute('rel', 'canonical');
       document.head.appendChild(canonicalLink);
     }
-    canonicalLink.setAttribute('href', canonicalUrl);
+    canonicalLink.setAttribute('href', canonicalHref);
+
+    const title = currentPage === BLOG_SLUG ? BLOG_TITLE : DEFAULT_TITLE;
+    const description = currentPage === BLOG_SLUG ? BLOG_DESCRIPTION : DEFAULT_DESCRIPTION;
+
+    document.title = title;
+    const setMeta = (selector: string, content: string) => {
+      const el = document.querySelector<HTMLMetaElement>(selector);
+      if (el) el.setAttribute('content', content);
+    };
+    setMeta('meta[name="description"]', description);
+    setMeta('meta[property="og:title"]', title);
+    setMeta('meta[property="og:description"]', description);
+    setMeta('meta[name="twitter:title"]', title);
+    setMeta('meta[name="twitter:description"]', description);
+
+    const existingArticleSchema = document.getElementById('article-jsonld');
+    if (existingArticleSchema) {
+      existingArticleSchema.remove();
+    }
+    if (currentPage === BLOG_SLUG) {
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.id = 'article-jsonld';
+      script.textContent = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: 'How Attic Insulation Contractors Can Get More Booked Estimates',
+        author: {
+          '@type': 'Person',
+          name: 'Oskar Jan Filipski',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'ShownLeads',
+        },
+        datePublished: '2026-11-17',
+      });
+      document.head.appendChild(script);
+    }
   }, [currentPage]);
 
   const navigateTo = useCallback((page: AppPage, hash?: string) => {
     setCurrentPage(page);
-    const targetUrl = page === 'home' ? (hash ? `/${hash}` : '/') : `/${page}`;
-    if (window.location.pathname !== targetUrl) {
-      window.history.pushState({}, '', targetUrl);
+    const targetPath =
+      page === 'home'
+        ? hash
+          ? `/${hash}`
+          : '/'
+        : hash
+          ? `/${page}${hash}`
+          : `/${page}`;
+    if (window.location.pathname + window.location.hash !== targetPath) {
+      window.history.pushState({}, '', targetPath);
     }
-    if (page === 'home' && hash) {
+    if (hash) {
       setTimeout(() => {
         const el = document.querySelector(hash);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth' });
-        }
-      }, 60);
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 80);
     } else {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -137,165 +191,157 @@ export default function App() {
   return (
     <LanguageProvider>
       <div className="min-h-screen bg-[#07080c] text-[#fffdf9] font-sans antialiased relative selection:bg-blue-500/30 selection:text-white">
-      {/* Ambient Caustic Cursor Dispersion */}
-      <CursorGlow />
+        <CursorGlow />
 
-      {/* Sticky Minimal Navbar */}
-      <Navbar 
-        onOpenQuiz={handleOpenQuiz} 
-        currentPage={currentPage} 
-        onNavigate={navigateTo} 
-      />
+        <Navbar
+          onOpenQuiz={handleOpenQuiz}
+          currentPage={currentPage}
+          onNavigate={navigateTo}
+        />
 
-      {/* Multi-Page Route Views */}
-      {currentPage === 'home' && (
-        <main id="main-content">
-          {/* Section 1: Hero (Centered Copy & CTA with Chromatic Prism Artifact) */}
-          <Hero onOpenQuiz={handleOpenQuiz} onTalkToSpecialist={handleOpenSpecialist} />
+        {currentPage === 'home' && (
+          <main id="main-content">
+            <Hero onOpenQuiz={handleOpenQuiz} onTalkToSpecialist={handleOpenSpecialist} />
 
-          {/* Section 2: Animated Client Logos (Only vector logos, zero text) */}
-          <ClientLogos />
+            <ClientLogos />
 
-          {/* Section 3: The 2 Core Pay-Per-Sit Investment Offers ($97 & $197) */}
-          <PricingPlans onOpenQuiz={handleOpenQuiz} onTalkToSpecialist={handleOpenSpecialist} />
+            <PricingPlans onOpenQuiz={handleOpenQuiz} onTalkToSpecialist={handleOpenSpecialist} />
 
-          {/* Section 6: Delivering Pay Per Estimate (Performance Model vs Retainers) */}
-          <DeliveringPayPerResults onOpenQuiz={handleOpenQuiz} />
+            <DeliveringPayPerResults onOpenQuiz={handleOpenQuiz} />
 
-          {/* Section 7: What Makes ShownLeads Different to Pay Per Lead Companies */}
-          <DifferentiationSector onOpenQuiz={handleOpenQuiz} />
+            <DifferentiationSector onOpenQuiz={handleOpenQuiz} />
 
-          {/* Section 8: How Does Pay Per Result Work With ShownLeads */}
-          <HowPayPerResultWorks onOpenQuiz={handleOpenQuiz} />
+            <HowPayPerResultWorks onOpenQuiz={handleOpenQuiz} />
 
-          {/* Section 9: Dedicated Pay-Per-Result Performance Sector (with Animated iPhone 17 & Calculator) */}
-          <PayPerResultSector onOpenQuiz={handleOpenQuiz} />
+            <PayPerResultSector onOpenQuiz={handleOpenQuiz} />
 
-          {/* Section 10: The Numbers (Animated stat counters) */}
-          <NumbersProof />
+            <NumbersProof />
 
-          {/* Section 11: Verified Contractor Results & WhatsApp Testimonials */}
-          <Testimonials onOpenQuiz={handleOpenQuiz} />
+            <Testimonials onOpenQuiz={handleOpenQuiz} />
 
-          {/* Section 12: ShownLeads vs Traditional Agencies (Comparison table) */}
-          <ComparisonTable />
+            <ComparisonTable />
 
-          {/* Section 11: FAQ (Pay-per-sit model and territory exclusivity) */}
-          <FAQ onOpenQuiz={handleOpenQuiz} onTalkToSpecialist={handleOpenSpecialist} />
+            <FAQ onOpenQuiz={handleOpenQuiz} onTalkToSpecialist={handleOpenSpecialist} />
 
-          {/* Section 16: Final CTA & Minimal Footer */}
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'company' && (
-        <main id="main-content">
-          <CompanyPage
-            onOpenQuiz={handleOpenQuiz}
-            onOpenSpecialist={handleOpenSpecialist}
-            onNavigateHome={() => navigateTo('home')}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+        {currentPage === 'company' && (
+          <main id="main-content">
+            <CompanyPage
+              onOpenQuiz={handleOpenQuiz}
+              onOpenSpecialist={handleOpenSpecialist}
+              onNavigateHome={() => navigateTo('home')}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'appointment-setting' && (
-        <main id="main-content">
-          <LeadGenPage
-            onOpenQuiz={handleOpenQuiz}
-            onOpenSpecialist={handleOpenSpecialist}
-            onNavigateHome={() => navigateTo('home')}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+        {currentPage === 'appointment-setting' && (
+          <main id="main-content">
+            <LeadGenPage
+              onOpenQuiz={handleOpenQuiz}
+              onOpenSpecialist={handleOpenSpecialist}
+              onNavigateHome={() => navigateTo('home')}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'appointments' && (
-        <main id="main-content">
-          <AppointmentsPage
-            onOpenQuiz={handleOpenQuiz}
-            onOpenSpecialist={handleOpenSpecialist}
-            onNavigateHome={() => navigateTo('home')}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+        {currentPage === 'appointments' && (
+          <main id="main-content">
+            <AppointmentsPage
+              onOpenQuiz={handleOpenQuiz}
+              onOpenSpecialist={handleOpenSpecialist}
+              onNavigateHome={() => navigateTo('home')}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'our-companies' && (
-        <main id="main-content">
-          <OurCompaniesPage
-            onOpenQuiz={handleOpenQuiz}
-            onOpenSpecialist={handleOpenSpecialist}
-            onNavigateHome={() => navigateTo('home')}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+        {currentPage === 'our-companies' && (
+          <main id="main-content">
+            <OurCompaniesPage
+              onOpenQuiz={handleOpenQuiz}
+              onOpenSpecialist={handleOpenSpecialist}
+              onNavigateHome={() => navigateTo('home')}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'our-services' && (
-        <main id="main-content">
-          <OurServicesPage
-            onOpenQuiz={handleOpenQuiz}
-            onOpenSpecialist={handleOpenSpecialist}
-            onNavigateHome={() => navigateTo('home')}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+        {currentPage === 'our-services' && (
+          <main id="main-content">
+            <OurServicesPage
+              onOpenQuiz={handleOpenQuiz}
+              onOpenSpecialist={handleOpenSpecialist}
+              onNavigateHome={() => navigateTo('home')}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'case-studies' && (
-        <main id="main-content">
-          <CaseStudiesPage
-            onOpenQuiz={handleOpenQuiz}
-            onOpenSpecialist={handleOpenSpecialist}
-            onNavigateHome={() => navigateTo('home')}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
-        </main>
-      )}
+        {currentPage === 'case-studies' && (
+          <main id="main-content">
+            <CaseStudiesPage
+              onOpenQuiz={handleOpenQuiz}
+              onOpenSpecialist={handleOpenSpecialist}
+              onNavigateHome={() => navigateTo('home')}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {currentPage === 'privacy-policy' && (
-        <main id="main-content">
-          <PrivacyPolicyPage
-            onNavigateHome={() => navigateTo('home')}
-            onNavigate={navigateTo}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} hideBookingWidget={true} />
-        </main>
-      )}
+        {currentPage === 'privacy-policy' && (
+          <main id="main-content">
+            <PrivacyPolicyPage
+              onNavigateHome={() => navigateTo('home')}
+              onNavigate={navigateTo}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} hideBookingWidget={true} />
+          </main>
+        )}
 
-      {currentPage === 'terms-and-conditions' && (
-        <main id="main-content">
-          <TermsPage
-            onNavigateHome={() => navigateTo('home')}
-            onNavigate={navigateTo}
-          />
-          <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} hideBookingWidget={true} />
-        </main>
-      )}
+        {currentPage === 'terms-and-conditions' && (
+          <main id="main-content">
+            <TermsPage
+              onNavigateHome={() => navigateTo('home')}
+              onNavigate={navigateTo}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} hideBookingWidget={true} />
+          </main>
+        )}
 
-      {/* 60-Second Qualification Quiz Modal */}
-      <QuizModal 
-        isOpen={isQuizOpen} 
-        onClose={handleCloseQuiz} 
-        onCompleted={handleQuizCompleted}
-      />
+        {currentPage === BLOG_SLUG && (
+          <main id="main-content">
+            <BlogArticlePage
+              onNavigateHome={() => navigateTo('home')}
+              onNavigate={navigateTo}
+            />
+            <FinalCTA onOpenQuiz={handleOpenQuiz} onNavigate={navigateTo} />
+          </main>
+        )}
 
-      {/* Direct Specialist Strategy Call Modal */}
-      <SpecialistModal
-        isOpen={isSpecialistOpen}
-        onClose={handleCloseSpecialist}
-      />
+        <QuizModal
+          isOpen={isQuizOpen}
+          onClose={handleCloseQuiz}
+          onCompleted={handleQuizCompleted}
+        />
 
-      {/* Subtle Expert Review Confirmation Toast */}
-      <Toast 
-        isVisible={isToastVisible} 
-        onClose={() => setIsToastVisible(false)}
-        applicantName={applicantName}
-        title="Application Received"
-        message="Your qualification responses have been logged. A senior growth strategist is reviewing your territory and ad account data, and will finalize your custom performance plan before your call."
-      />
-    </div>
+        <SpecialistModal
+          isOpen={isSpecialistOpen}
+          onClose={handleCloseSpecialist}
+        />
+
+        <Toast
+          isVisible={isToastVisible}
+          onClose={() => setIsToastVisible(false)}
+          applicantName={applicantName}
+          title="Application Received"
+          message="Your qualification responses have been logged. A senior growth strategist is reviewing your territory and ad account data, and will finalize your custom performance plan before your call."
+        />
+      </div>
     </LanguageProvider>
   );
 }

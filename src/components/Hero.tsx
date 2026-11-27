@@ -2,7 +2,6 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, Phone } from 'lucide-react';
 import { AnimatedBackground } from './AnimatedBackground';
-import { useLanguage } from '../context/LanguageContext';
 
 interface HeroProps {
   onOpenQuiz?: () => void;
@@ -10,14 +9,13 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) => {
-  const { t } = useLanguage();
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
       transition: {
         staggerChildren: 0.12,
-        delayChildren: 0.08,
+        delayChildren: 0.1,
       },
     },
   };
@@ -34,12 +32,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
   return (
     <section
       id="hero-section"
-      className="relative min-h-[90vh] flex flex-col justify-center items-center pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden bg-[#07080c]"
+      className="relative min-h-[85vh] flex flex-col justify-center items-center pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden bg-[#07080c]"
     >
-      {/* Framer/Fundory Luminous Blue Aurora Header Glow */}
+      {/* Top Electric Blue Aurora Glow */}
       <div className="absolute top-0 inset-x-0 h-[560px] pointer-events-none aurora-hero-glow z-0 opacity-90" />
 
-      {/* Visually Animated Background Layer */}
+      {/* Subtle Ambient Background Grid/Particles */}
       <AnimatedBackground />
 
       <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 w-full relative z-10 text-center">
@@ -49,9 +47,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
           animate="visible"
           className="flex flex-col items-center text-center max-w-5xl mx-auto"
         >
-
-
-          {/* Primary Headline with Framer-style Serif Italic Accent */}
+          {/* Main Headline */}
           <motion.h1
             variants={itemVariants}
             className="font-heading uppercase text-4xl sm:text-6xl md:text-7xl lg:text-[4.75rem] xl:text-[5.25rem] text-[#fffdf9] font-normal leading-[1.02] tracking-[0.015em] mb-6 max-w-5xl select-none"
@@ -63,7 +59,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
             Appointments for Attic Insulation Contractors.
           </motion.h1>
 
-          {/* Supporting Headline */}
+          {/* Subheadline */}
           <motion.h2
             variants={itemVariants}
             className="font-sans text-base sm:text-lg lg:text-[1.15rem] text-[#fffdf9]/85 font-normal max-w-3xl leading-[1.68] mb-10"
@@ -71,7 +67,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
             Built for attic insulation contractors and business owners. We run the ads, qualify homeowners and book estimate appointments on your calendar, and you pay per appointment that shows.
           </motion.h2>
 
-          {/* Action Buttons: "SEE IF YOUR BUSINESS QUALIFIES" and "BOOK A GROWTH STRATEGY CALL" */}
+          {/* Dual Action Buttons */}
           <motion.div
             variants={itemVariants}
             className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto"
@@ -95,13 +91,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
             </button>
           </motion.div>
 
-          {/* Wistia Video Sales Letter (VSL) Embed directly under the CTA buttons */}
+          {/* Centered Wistia VSL Container */}
           <motion.div
             variants={itemVariants}
             className="w-full max-w-4xl mx-auto mt-12 sm:mt-14"
           >
             <div className="relative rounded-2xl overflow-hidden border border-white/[0.12] bg-[#0c0e17]/90 shadow-[0_25px_70px_rgba(0,0,0,0.9)] p-2 sm:p-3">
-              {/* Top Bar Decoration */}
               <div className="flex items-center justify-between px-3 py-2 border-b border-white/[0.06] mb-2 text-xs font-sans text-gray-400">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-red-500/80 inline-block" />
@@ -116,16 +111,17 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuiz, onTalkToSpecialist }) =>
                 </span>
               </div>
 
-              {/* Wistia Custom Element */}
               <div className="relative rounded-xl overflow-hidden bg-black/80 aspect-video shadow-inner">
-                <wistia-player
-                  media-id="hi3zcl5d2a"
-                  aspect="1.7777777777777777"
-                ></wistia-player>
+                <iframe
+                  src="https://fast.wistia.net/embed/iframe/hi3zcl5d2a?seo=false"
+                  title="ShownLeads Master Walkthrough"
+                  allow="autoplay; fullscreen"
+                  allowFullScreen
+                  className="w-full h-full border-0 block"
+                />
               </div>
             </div>
           </motion.div>
-
         </motion.div>
       </div>
     </section>

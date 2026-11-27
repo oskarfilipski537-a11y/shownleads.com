@@ -69,6 +69,59 @@ export const TermsPage: React.FC<TermsPageProps> = ({
 
         {/* Document Content */}
         <div className="space-y-10 font-sans text-sm sm:text-[15px] leading-relaxed text-gray-300">
+          {/* SMS Terms */}
+          <section id="sms-terms" className="space-y-4 scroll-mt-28">
+            <div className="flex items-center gap-2.5 text-white">
+              <div className="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0">
+                <MessageSquare className="w-4 h-4" />
+              </div>
+              <h2 className="font-heading uppercase text-xl sm:text-2xl text-white tracking-wide">
+                SMS Terms
+              </h2>
+            </div>
+            <div className="p-6 rounded-[22px] bg-gradient-to-b from-[#0e1220] to-[#0a0d17] border border-blue-500/30 shadow-xl space-y-3">
+              <ul className="space-y-2.5 text-sm text-gray-300 leading-relaxed">
+                <li>
+                  <strong className="text-white">Program name:</strong> ShownLeads Appointment Notifications
+                </li>
+                <li>
+                  <strong className="text-white">Description:</strong> appointment confirmations and reminders for strategy calls you booked with ShownLeads
+                </li>
+                <li>
+                  <strong className="text-white">Opt-in:</strong> unchecked consent box on our booking form
+                </li>
+                <li>
+                  Up to 5 messages per booking; message and data rates may apply
+                </li>
+                <li>
+                  Reply <strong className="text-white font-mono">STOP</strong> to cancel, <strong className="text-white font-mono">HELP</strong> for help
+                </li>
+                <li>
+                  <strong className="text-white">Contact:</strong>{' '}
+                  <a href="mailto:oskar@shownleads.com" className="text-blue-400 hover:underline font-mono">
+                    oskar@shownleads.com
+                  </a>
+                </li>
+                <li>
+                  <strong className="text-white">Privacy Policy:</strong>{' '}
+                  <a
+                    href="/privacy-policy"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigate('privacy-policy');
+                    }}
+                    className="text-blue-400 hover:underline font-medium"
+                  >
+                    Privacy Policy
+                  </a>
+                </li>
+                <li>
+                  Carriers are not liable for delayed or undelivered messages
+                </li>
+              </ul>
+            </div>
+          </section>
+
           {/* Program Description */}
           <section className="space-y-4">
             <div className="flex items-center gap-2.5 text-white">

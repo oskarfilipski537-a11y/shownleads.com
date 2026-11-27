@@ -1,13 +1,14 @@
-export type AppPage = 
-  | 'home' 
-  | 'company' 
-  | 'appointment-setting' 
-  | 'appointments' 
-  | 'our-companies' 
-  | 'our-services' 
+export type AppPage =
+  | 'home'
+  | 'company'
+  | 'appointment-setting'
+  | 'appointments'
+  | 'our-companies'
+  | 'our-services'
   | 'case-studies'
   | 'privacy-policy'
-  | 'terms-and-conditions';
+  | 'terms-and-conditions'
+  | 'blog/how-attic-insulation-contractors-get-more-booked-estimates';
 
 export interface QuizOption {
   id: string;
@@ -48,6 +49,12 @@ export interface ComparisonRow {
   shownLeadsHighlight?: boolean;
 }
 
+export interface FAQItem {
+  id: string;
+  question: string;
+  answer: string;
+}
+
 export interface TestimonialItem {
   id: string;
   quote: string;
@@ -80,12 +87,6 @@ export interface TestimonialItem {
     theOutcome: string[];
     metricsBreakdown: { label: string; value: string }[];
   };
-}
-
-export interface FAQItem {
-  id: string;
-  question: string;
-  answer: string;
 }
 
 export interface PackageOption {

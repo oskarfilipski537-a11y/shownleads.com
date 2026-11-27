@@ -1,8 +1,18 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { motion, useScroll, useSpring, AnimatePresence } from 'motion/react';
-import { Menu, X, ArrowUpRight, ChevronRight, Globe, ChevronDown, Instagram, Linkedin, Facebook } from 'lucide-react';
-import { AppPage } from '../types';
+import {
+  Menu,
+  X,
+  ArrowUpRight,
+  ChevronRight,
+  ChevronDown,
+  Globe,
+  Instagram,
+  Linkedin,
+  Facebook,
+} from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { AppPage } from '../types';
 
 interface NavbarProps {
   onOpenQuiz: () => void;
@@ -10,16 +20,17 @@ interface NavbarProps {
   onNavigate?: (page: AppPage, hash?: string) => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ 
-  onOpenQuiz, 
-  currentPage = 'home', 
-  onNavigate 
+export const Navbar: React.FC<NavbarProps> = ({
+  onOpenQuiz,
+  currentPage = 'home',
+  onNavigate,
 }) => {
-  const { language, setLanguage, languages, currentLanguageOption, t } = useLanguage();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [langDropdownOpen, setLangDropdownOpen] = useState(false);
-  const langDropdownRef = useRef<HTMLDivElement>(null);
+  const langRef = useRef<HTMLDivElement>(null);
+
+  const { language, setLanguage, languages, currentLanguageOption, t } = useLanguage();
 
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
@@ -30,7 +41,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   useEffect(() => {
     let ticking = false;
-
     const handleScroll = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
@@ -41,19 +51,18 @@ export const Navbar: React.FC<NavbarProps> = ({
         ticking = true;
       }
     };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
-    const handleClickOutside = (event: MouseEvent) => {
-      if (langDropdownRef.current && !langDropdownRef.current.contains(event.target as Node)) {
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (langRef.current && !langRef.current.contains(e.target as Node)) {
         setLangDropdownOpen(false);
       }
     };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
     document.addEventListener('mousedown', handleClickOutside);
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-      document.removeEventListener('mousedown', handleClickOutside);
-    };
+    return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
   const handleNavClick = (page: AppPage, hash?: string) => {
@@ -61,12 +70,12 @@ export const Navbar: React.FC<NavbarProps> = ({
     if (onNavigate) {
       onNavigate(page, hash);
     } else {
-      const url = page === 'home' ? (hash ? `/${hash}` : '/') : `/${page}`;
-      window.location.assign(url);
+      const targetUrl = page === 'home' ? '/' : `/${page}`;
+      window.location.assign(targetUrl);
     }
   };
 
-  const navLinks: { id: AppPage; label: string; badge?: string }[] = [
+  const navItems: { id: AppPage; label: string; badge?: string }[] = [
     { id: 'home', label: t.navHome },
     { id: 'company', label: t.navCompany },
     { id: 'appointments', label: t.navAppointments },
@@ -75,7 +84,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <>
-      {/* Top Hairline Scroll Progress Bar */}
       <motion.div
         id="scroll-progress-bar"
         className="fixed top-0 left-0 right-0 h-[1.5px] z-50 origin-left pointer-events-none"
@@ -85,7 +93,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         }}
       />
 
-      {/* Floating Logo Top-Left (Optimized sizing & vertical alignment across all views) */}
+      {/* Brand Logo Top-Left */}
       <div className="fixed top-3 sm:top-4 lg:top-5 left-4 sm:left-6 lg:left-8 z-40 pointer-events-auto flex items-center h-10 lg:h-11">
         <button
           onClick={() => handleNavClick('home')}
@@ -102,21 +110,23 @@ export const Navbar: React.FC<NavbarProps> = ({
         </button>
       </div>
 
-      {/* Floating Top-Right Cluster: Language Changing Tool + CTA Button (Desktop / Laptop) */}
+      {/* Top-Right Desktop Language + Book a Call CTA */}
       <div className="fixed top-3 sm:top-4 lg:top-5 right-4 sm:right-6 lg:right-8 z-40 pointer-events-auto hidden lg:flex items-center gap-2 h-10 lg:h-11">
-        {/* Language Changing Tool Dropdown */}
-        <div className="relative" ref={langDropdownRef}>
+        <div className="relative" ref={langRef}>
           <button
-            onClick={() => setLangDropdownOpen(!langDropdownOpen)}
+            onClick={() => setLangDropdownOpen((prev) => !prev)}
             className="inline-flex items-center gap-1.5 border border-[#2e323e] bg-[#0c0d10]/90 hover:bg-[#181a22] text-[#fffdf9] backdrop-blur-xl rounded-full px-3 py-2 text-xs font-sans font-medium transition-all duration-200 cursor-pointer shadow-md"
             aria-label="Change language"
           >
             <span className="text-sm">{currentLanguageOption.flag}</span>
             <span className="font-mono text-[11px] uppercase">{currentLanguageOption.shortLabel}</span>
-            <ChevronDown className={`w-3.5 h-3.5 text-[#888888] transition-transform duration-200 ${langDropdownOpen ? 'rotate-180' : ''}`} />
+            <ChevronDown
+              className={`w-3.5 h-3.5 text-[#888888] transition-transform duration-200 ${
+                langDropdownOpen ? 'rotate-180' : ''
+              }`}
+            />
           </button>
 
-          {/* Glass Dropdown Menu */}
           <AnimatePresence>
             {langDropdownOpen && (
               <motion.div
@@ -129,26 +139,28 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <div className="text-[10px] font-mono tracking-[0.14em] uppercase text-[#6f7e8f] px-3 py-1 font-semibold">
                   {t.languageLabel}
                 </div>
-                {languages.map((l) => {
-                  const isSelected = language === l.code;
+                {languages.map((lang) => {
+                  const isActive = language === lang.code;
                   return (
                     <button
-                      key={l.code}
+                      key={lang.code}
                       onClick={() => {
-                        setLanguage(l.code);
+                        setLanguage(lang.code);
                         setLangDropdownOpen(false);
                       }}
                       className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-sans transition-colors cursor-pointer text-left ${
-                        isSelected
+                        isActive
                           ? 'bg-blue-500/15 text-blue-400 font-semibold'
                           : 'text-[#d6dee8] hover:bg-[#16181f] hover:text-[#fffdf9]'
                       }`}
                     >
                       <span className="flex items-center gap-2">
-                        <span>{l.flag}</span>
-                        <span>{l.nativeLabel}</span>
+                        <span>{lang.flag}</span>
+                        <span>{lang.nativeLabel}</span>
                       </span>
-                      {isSelected && <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(59,130,246,0.8)]" />}
+                      {isActive && (
+                        <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(59,130,246,0.8)]" />
+                      )}
                     </button>
                   );
                 })}
@@ -157,7 +169,6 @@ export const Navbar: React.FC<NavbarProps> = ({
           </AnimatePresence>
         </div>
 
-        {/* CTA Button matching Framer Fundory aesthetic */}
         <button
           id="nav-apply-btn"
           onClick={onOpenQuiz}
@@ -168,12 +179,11 @@ export const Navbar: React.FC<NavbarProps> = ({
         </button>
       </div>
 
-      {/* Centered Compact Floating Nav Bar for Pages Only (Optimized Width, 35px Radius, Zero Green Outlines) */}
+      {/* Centered Floating Pill Header */}
       <header
         id="main-nav"
         className="fixed top-3 sm:top-4 lg:top-5 inset-x-0 z-40 flex items-center justify-center pointer-events-none px-4 sm:px-6 lg:px-8 h-10 lg:h-11"
       >
-        {/* Desktop Pages Pill */}
         <nav
           className={`pointer-events-auto rounded-[35px] transition-all duration-300 ease-[cubic-bezier(0.52,0.01,0,1)] hidden lg:flex items-center gap-0.5 xl:gap-1.5 px-2.5 xl:px-4 py-1.5 xl:py-2 ${
             scrolled
@@ -181,32 +191,30 @@ export const Navbar: React.FC<NavbarProps> = ({
               : 'bg-[#0c0d10]/85 backdrop-blur-lg border border-[#242732]/85 shadow-[0_8px_32px_rgba(0,0,0,0.65)]'
           }`}
         >
-          {navLinks.map((link) => {
-            const isActive = currentPage === link.id;
+          {navItems.map((item) => {
+            const isActive = currentPage === item.id;
             return (
               <button
-                key={link.id}
-                onClick={() => handleNavClick(link.id)}
+                key={item.id}
+                onClick={() => handleNavClick(item.id)}
                 className={`px-3 py-1.5 rounded-full text-[11px] xl:text-xs uppercase tracking-[0.06em] xl:tracking-[0.08em] font-sans font-medium transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
-                  isActive 
-                    ? 'bg-[#1e2028] text-[#fffdf9] font-semibold border border-[#333644] shadow-sm' 
+                  isActive
+                    ? 'bg-[#1e2028] text-[#fffdf9] font-semibold border border-[#333644] shadow-sm'
                     : 'text-[#fffdf9]/70 hover:text-[#fffdf9] hover:bg-[#14151a]'
                 }`}
               >
-                <span>{link.label}</span>
-                {link.badge && (
+                <span>{item.label}</span>
+                {item.badge && (
                   <span className="px-1.5 py-0.2 rounded-full bg-[#1e2026] text-[9px] text-[#cfd9e4] border border-[#2e3238]">
-                    {link.badge}
+                    {item.badge}
                   </span>
                 )}
               </button>
             );
           })}
 
-          {/* Divider between nav links and social buttons */}
           <div className="h-4 w-[1px] bg-[#2a2d39] mx-1 xl:mx-1.5" />
 
-          {/* Social Media Buttons */}
           <div className="flex items-center gap-1">
             <a
               href="https://www.instagram.com"
@@ -241,14 +249,13 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </nav>
 
-        {/* Mobile / Tablet Compact Floating Control (Right-aligned, perfectly centered) */}
+        {/* Mobile Controls */}
         <div className="pointer-events-auto lg:hidden flex items-center gap-1.5 sm:gap-2 ml-auto">
-          {/* Mobile Language Button */}
           <button
             onClick={() => {
-              const currentIndex = languages.findIndex((l) => l.code === language);
-              const nextLang = languages[(currentIndex + 1) % languages.length].code;
-              setLanguage(nextLang);
+              const idx = languages.findIndex((l) => l.code === language);
+              const nextCode = languages[(idx + 1) % languages.length].code;
+              setLanguage(nextCode);
             }}
             className="inline-flex items-center gap-1 border border-[#2e323e] bg-[#0c0d10]/90 rounded-full px-2.5 py-1.5 text-[11px] font-mono font-medium text-[#fffdf9] backdrop-blur-md shadow-md active:scale-95"
             title="Switch Language"
@@ -265,8 +272,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span>{t.navQualify}</span>
             <ArrowUpRight className="w-3 h-3 ml-1 opacity-80" />
           </button>
+
           <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
             className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center rounded-full border border-[#2e3238] bg-[#0c0d10]/90 backdrop-blur-md text-[#fffdf9] hover:text-[#fffdf9] hover:border-[#fffdf9]/40 active:scale-95 transition-colors cursor-pointer shadow-[0_4px_16px_rgba(0,0,0,0.6)]"
             aria-label="Toggle navigation menu"
           >
@@ -275,7 +283,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
       </header>
 
-      {/* Mobile Slide-down Drawer Navigation (Zero Green Outlines) */}
+      {/* Mobile Dropdown Navigation Drawer */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
@@ -286,22 +294,22 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="fixed inset-x-3 sm:inset-x-6 top-[60px] sm:top-[70px] z-30 max-w-lg mx-auto rounded-[28px] bg-[#0c0d10]/95 border border-[#2e3238] p-4 sm:p-5 lg:hidden shadow-2xl backdrop-blur-2xl"
           >
             <nav className="flex flex-col space-y-2">
-              {navLinks.map((link) => {
-                const isActive = currentPage === link.id;
+              {navItems.map((item) => {
+                const isActive = currentPage === item.id;
                 return (
                   <button
-                    key={link.id}
-                    onClick={() => handleNavClick(link.id)}
+                    key={item.id}
+                    onClick={() => handleNavClick(item.id)}
                     className={`flex items-center justify-between p-3 rounded-[14px] text-xs uppercase tracking-wider font-sans font-medium transition-colors text-left cursor-pointer ${
-                      isActive 
-                        ? 'bg-[#181a22] text-[#fffdf9] font-semibold' 
+                      isActive
+                        ? 'bg-[#181a22] text-[#fffdf9] font-semibold'
                         : 'text-[#fffdf9]/75 hover:bg-[#14151a]'
                     }`}
                   >
-                    <span>{link.label}</span>
-                    {link.badge ? (
+                    <span>{item.label}</span>
+                    {item.badge ? (
                       <span className="px-2 py-0.5 rounded-full bg-[#1e2026] text-[10px] text-[#cfd9e4]">
-                        {link.badge} Niches
+                        {item.badge} Niches
                       </span>
                     ) : (
                       <ChevronRight className="w-3.5 h-3.5 text-[#6f879c]" />
@@ -310,36 +318,34 @@ export const Navbar: React.FC<NavbarProps> = ({
                 );
               })}
 
-              {/* Language Changing Tool in Mobile Drawer */}
               <div className="pt-3 pb-2">
                 <div className="text-[10px] font-mono tracking-[0.14em] uppercase text-[#7e8c9d] mb-2 px-1 font-semibold flex items-center gap-1.5">
                   <Globe className="w-3 h-3 text-blue-400" /> {t.languageLabel}
                 </div>
                 <div className="grid grid-cols-2 gap-1.5">
-                  {languages.map((l) => {
-                    const isSelected = language === l.code;
+                  {languages.map((lang) => {
+                    const isActive = language === lang.code;
                     return (
                       <button
-                        key={l.code}
-                        onClick={() => setLanguage(l.code)}
+                        key={lang.code}
+                        onClick={() => setLanguage(lang.code)}
                         className={`flex items-center justify-between px-3 py-2 rounded-full text-xs font-sans transition-all cursor-pointer ${
-                          isSelected
+                          isActive
                             ? 'bg-white text-black font-semibold shadow-sm'
                             : 'bg-[#14151a] text-[#c9d4e0] hover:bg-[#1a1c22]'
                         }`}
                       >
                         <span className="flex items-center gap-1.5">
-                          <span>{l.flag}</span>
-                          <span>{l.nativeLabel}</span>
+                          <span>{lang.flag}</span>
+                          <span>{lang.nativeLabel}</span>
                         </span>
-                        {isSelected && <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />}
+                        {isActive && <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />}
                       </button>
                     );
                   })}
                 </div>
               </div>
 
-              {/* Social Channels in Mobile Drawer */}
               <div className="pt-3 pb-2">
                 <div className="text-[10px] font-mono tracking-[0.14em] uppercase text-[#7e8c9d] mb-2 px-1 font-semibold">
                   Social Channels
@@ -378,17 +384,16 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
               </div>
 
-              {/* Legal Links in Mobile Drawer */}
               <div className="pt-2 flex items-center justify-center gap-3 text-[11px] font-sans text-[#7e8c9d]">
-                <button 
-                  onClick={() => handleNavClick('privacy-policy')} 
+                <button
+                  onClick={() => handleNavClick('privacy-policy')}
                   className="hover:text-white transition-colors cursor-pointer"
                 >
                   Privacy Policy
                 </button>
                 <span>•</span>
-                <button 
-                  onClick={() => handleNavClick('terms-and-conditions')} 
+                <button
+                  onClick={() => handleNavClick('terms-and-conditions')}
                   className="hover:text-white transition-colors cursor-pointer"
                 >
                   SMS Terms &amp; Conditions
